@@ -1,0 +1,27 @@
+# Odds sheet built by pickem-next-stage on 2026-12-01.
+# Seeds 1-8: invited teams in VRS standing order (https://raw.githubusercontent.com/ValveSoftware/counter-strike_regional_standings/main/invitation/2026/standings_global_2026_11_02.md, standings as of 2026-11-02).
+# Seeds 9-16: teams advancing from data/stage2_odds.csv, in final mid-stage seed order
+# (record, then Difficulty, then initial seed), replayed from https://liquipedia.net/counterstrike/PGL/2026/Singapore/Stage_2.
+# Round 1 is seed k v seed k+8. Fill in DECIMAL odds as described in
+# examples/singapore_2026_stage1_odds.csv, then run pickem-odds on this file.
+# Odds (decimal), captured 2026-12-01 ~17:00 AST, before Stage 3 lock (04:00 UTC 2026-12-02):
+#   r1_odds Pinnacle match moneyline; qualify_odds = Thunderpick 'reach playoffs'; win_major_odds Thunderpick.
+#   Thunderpick 3-0 / 0-3 / reach-final prices are held out of the fit: data/stage3_holdout_markets.csv.
+# Book names: BB Team = BETBOOM, NAVI = Natus Vincere, 1W / The One (1w) = 1win, Furia Esports = FURIA, Mouz = MOUZ.
+seed,team,vrs_points,r1_opponent,r1_odds,qualify_odds,not_qualify_odds,win_major_odds
+1,MOUZ,1960,FUT,1.512,1.20,,4.20
+2,Vitality,1922,G2,1.287,1.10,,3.00
+3,FURIA,1912,Ninjas in Pyjamas,1.314,1.20,,4.20
+4,Aurora,1860,1win,1.487,1.80,,20.00
+5,Spirit,1842,Astralis,1.231,1.15,,4.20
+6,BETBOOM,1786,Nemiga,1.694,2.00,,25.00
+7,Falcons,1764,100 Thieves,1.411,1.45,,9.00
+8,Legacy,1662,Natus Vincere,3.390,2.45,,35.00
+9,FUT,1721,MOUZ,2.650,1.75,,15.00
+10,G2,1616,Vitality,3.830,2.90,,50.00
+11,Ninjas in Pyjamas,1564,FURIA,3.600,3.15,,65.00
+12,1win,1598,Aurora,2.730,2.20,,30.00
+13,Astralis,1572,Spirit,4.440,3.15,,60.00
+14,Nemiga,1650,BETBOOM,2.230,2.85,,50.00
+15,100 Thieves,1511,Falcons,3.030,3.25,,70.00
+16,Natus Vincere,1589,Legacy,1.346,1.75,,15.00

@@ -101,14 +101,43 @@ Full analysis: [leaderboards/singapore_stage1.md](leaderboards/singapore_stage1.
 <!-- leaderboard:singapore_stage2 -->
 | # | Card | Source | Approach | Overlap | P(≥5) | P(≥6) | E[correct] | Correct | Cleared |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Mine (submitted) | me | optimizer pick | 10/10 | 41.0% | 18.1% | 4.19 | – | – |
-| 2 | Optimizer #1 | optimizer | optimizer pick | 10/10 | 41.0% | 18.1% | 4.19 | – | – |
-| 3 | Seed chalk | seed chalk | seed chalk | 5/10 | 25.8% | 9.1% | 3.64 | – | – |
+| 1 | Mine (submitted) | me | optimizer pick | 10/10 | 41.0% | 18.1% | 4.19 | 6 | ✓ |
+| 2 | Optimizer #1 | optimizer | optimizer pick | 10/10 | 41.0% | 18.1% | 4.19 | 6 | ✓ |
+| 3 | Seed chalk | seed chalk | seed chalk | 5/10 | 25.8% | 9.1% | 3.64 | 5 | ✓ |
 
-Results are not in yet.
+Cards that cleared: 3, average P(≥5) 36.0%. Cards that didn't: 0, average P(≥5) n/a.
+
+Expected clears (sum of P(≥5)): 1.1; actual clears: 3. Brier score of P(≥5): 0.415. With this few cards these are anecdotes, not a test of the model.
 
 Full analysis: [leaderboards/singapore_stage2.md](leaderboards/singapore_stage2.md)
 <!-- /leaderboard:singapore_stage2 -->
+
+### Singapore Stage 3
+
+<!-- leaderboard:singapore_stage3 -->
+| # | Card | Source | Approach | Overlap | P(≥5) | P(≥6) | E[correct] | Correct | Cleared |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | Book favourites | common method | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | – | – |
+| 2 | Optimizer #1 | optimizer | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | – | – |
+| 3 | Optimizer #2 | optimizer | one surprise 0-3 | 9/10 | 41.2% | 18.5% | 4.19 | – | – |
+| 4 | Optimizer #3 | optimizer | one surprise 0-3 | 9/10 | 40.8% | 18.0% | 4.19 | – | – |
+| 5 | V2 | me-variant | one surprise 0-3 | 9/10 | 40.8% | 18.0% | 4.19 | – | – |
+| 6 | Optimizer #4 | optimizer | one surprise 0-3 | 9/10 | 40.8% | 18.2% | 4.16 | – | – |
+| 7 | Optimizer #5 | optimizer | chalk | 9/10 | 40.5% | 17.8% | 4.16 | – | – |
+| 8 | V6 | me-variant | one surprise 0-3 | 9/10 | 39.3% | 17.1% | 4.13 | – | – |
+| 9 | V3 | me-variant | chalk | 9/10 | 39.0% | 17.0% | 4.10 | – | – |
+| 10 | V1 | me-variant | one dark horse to 3-0; 3-0 favourite in Advance | 8/10 | 38.0% | 16.7% | 4.12 | – | – |
+| 11 | V4 | me-variant | chalk | 9/10 | 35.3% | 14.6% | 3.97 | – | – |
+| 12 | V5 | me-variant | one dark horse to 3-0; one surprise 0-3; 3-0 favourite in Advance | 6/10 | 34.7% | 14.7% | 3.98 | – | – |
+| 13 | Mine (submitted) | me | one surprise 0-3; contrarian advances | 7/10 | 30.6% | 11.5% | 3.81 | – | – |
+| 14 | Me A | me | one dark horse to 3-0; one surprise 0-3; contrarian advances; 3-0 favourite in Advance | 5/10 | 27.8% | 10.6% | 3.71 | – | – |
+| 15 | Seed chalk | seed chalk | seed chalk | 5/10 | 25.7% | 9.9% | 3.61 | – | – |
+| 16 | Me B | me | one dark horse to 3-0; one surprise 0-3; 3-0 favourite in Advance | 5/10 | 25.5% | 9.5% | 3.62 | – | – |
+
+Results are not in yet.
+
+Full analysis: [leaderboards/singapore_stage3.md](leaderboards/singapore_stage3.md)
+<!-- /leaderboard:singapore_stage3 -->
 
 ## Usage
 

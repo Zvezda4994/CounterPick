@@ -1,0 +1,2146 @@
+{
+ "version": 1,
+ "name": "singapore_stage3",
+ "snapshot": {
+  "path": "snapshots/singapore_stage3.json",
+  "sha256": "f657ad23bc10b21b7cf640fd204c36217c85cf4cf7444d7dee56561658085ad3",
+  "frozen": {
+   "at": "2026-12-01T21:02:52+00:00",
+   "source": "data\\stage3.json",
+   "source_sha256": "7b0901ae9c0759e807647d4c527597d9d60a0da94e7ae21d65fd530f3e91f03e",
+   "odds": "snapshots/singapore_stage3_odds.csv",
+   "code_commit": "9d3ec96+dirty"
+  }
+ },
+ "scoring": {
+  "sims": 100000,
+  "seed": 1,
+  "spread": 1.0,
+  "sims_per_draw": 1000,
+  "optimizer": {
+   "seed": 0,
+   "sims": 100000
+  },
+  "code_commit": "9d3ec96+dirty",
+  "scored_at": "2026-12-01T21:19:58+00:00"
+ },
+ "optimal": {
+  "name": "Optimizer #1",
+  "picks": {
+   "3-0": [
+    "Vitality",
+    "Spirit"
+   ],
+   "0-3": [
+    "Astralis",
+    "100 Thieves"
+   ],
+   "advance": [
+    "MOUZ",
+    "FURIA",
+    "Aurora",
+    "Falcons",
+    "FUT",
+    "Natus Vincere"
+   ]
+  }
+ },
+ "teams": [
+  {
+   "team": "MOUZ",
+   "seed": 1,
+   "p": {
+    "3-0": 0.25708,
+    "advance": 0.55863,
+    "0-3": 0.02408
+   },
+   "records": {
+    "3-0": 0.25708,
+    "3-1": 0.31335,
+    "3-2": 0.24528,
+    "2-3": 0.09697,
+    "1-3": 0.06324,
+    "0-3": 0.02408
+   },
+   "actual_record": null,
+   "p_actual_record": null
+  },
+  {
+   "team": "Vitality",
+   "seed": 2,
+   "p": {
+    "3-0": 0.3694,
+    "advance": 0.51923,
+    "0-3": 0.01179
+   },
+   "records": {
+    "3-0": 0.3694,
+    "3-1": 0.32691,
+    "3-2": 0.19232,
+    "2-3": 0.06241,
+    "1-3": 0.03717,
+    "0-3": 0.01179
+   },
+   "actual_record": null,
+   "p_actual_record": null
+  },
+  {
+   "team": "FURIA",
+   "seed": 3,
+   "p": {
+    "3-0": 0.29341,
+    "advance": 0.53067,
+    "0-3": 0.01962
+   },
+   "records": {
+    "3-0": 0.29341,
+    "3-1": 0.31072,
+    "3-2": 0.21995,
+    "2-3": 0.09786,
+    "1-3": 0.05844,
+    "0-3": 0.01962
+   },
+   "actual_record": null,
+   "p_actual_record": null
+  },
+  {
+   "team": "Aurora",
+   "seed": 4,
+   "p": {
+    "3-0": 0.12306,
+    "advance": 0.45782,
+    "0-3": 0.0614
+   },
+   "records": {
+    "3-0": 0.12306,
+    "3-1": 0.22394,
+    "3-2": 0.23388,
+    "2-3": 0.20756,
+    "1-3": 0.15016,
+    "0-3": 0.0614
+   },
+   "actual_record": null,
+   "p_actual_record": null
+  },
+  {
+   "team": "Spirit",
+   "seed": 5,
+   "p": {
+    "3-0": 0.32766,
+    "advance": 0.53694,
+    "0-3": 0.01467
+   },
+   "records": {
+    "3-0": 0.32766,
+    "3-1": 0.33168,
+    "3-2": 0.20526,
+    "2-3": 0.07578,
+    "1-3": 0.04495,
+    "0-3": 0.01467
+   },
+   "actual_record": null,
+   "p_actual_record": null
+  },
+  {
+   "team": "BETBOOM",
+   "seed": 6,
+   "p": {
+    "3-0": 0.07796,
+    "advance": 0.37339,
+    "0-3": 0.09416
+   },
+   "records": {
+    "3-0": 0.07796,
+    "3-1": 0.17197,
+    "3-2": 0.20142,
+    "2-3": 0.24687,
+    "1-3": 0.20762,
+    "0-3": 0.09416
+   },
+   "actual_record": null,
+   "p_actual_record": null
+  },
+  {
+   "team": "Falcons",
+   "seed": 7,
+   "p": {
+    "3-0": 0.16033,
+    "advance": 0.5171,
+    "0-3": 0.04171
+   },
+   "records": {
+    "3-0": 0.16033,
+    "3-1": 0.27365,
+    "3-2": 0.24345,
+    "2-3": 0.16808,
+    "1-3": 0.11278,
+    "0-3": 0.04171
+   },
+   "actual_record": null,
+   "p_actual_record": null
+  },
+  {
+   "team": "Legacy",
+   "seed": 8,
+   "p": {
+    "3-0": 0.02815,
+    "advance": 0.23709,
+    "0-3": 0.19654
+   },
+   "records": {
+    "3-0": 0.02815,
+    "3-1": 0.09555,
+    "3-2": 0.14154,
+    "2-3": 0.25084,
+    "1-3": 0.28738,
+    "0-3": 0.19654
+   },
+   "actual_record": null,
+   "p_actual_record": null
+  },
+  {
+   "team": "FUT",
+   "seed": 9,
+   "p": {
+    "3-0": 0.07166,
+    "advance": 0.42542,
+    "0-3": 0.10745
+   },
+   "records": {
+    "3-0": 0.07166,
+    "3-1": 0.19177,
+    "3-2": 0.23365,
+    "2-3": 0.21055,
+    "1-3": 0.18492,
+    "0-3": 0.10745
+   },
+   "actual_record": null,
+   "p_actual_record": null
+  },
+  {
+   "team": "G2",
+   "seed": 10,
+   "p": {
+    "3-0": 0.02948,
+    "advance": 0.24549,
+    "0-3": 0.21592
+   },
+   "records": {
+    "3-0": 0.02948,
+    "3-1": 0.09926,
+    "3-2": 0.14623,
+    "2-3": 0.23254,
+    "1-3": 0.27657,
+    "0-3": 0.21592
+   },
+   "actual_record": null,
+   "p_actual_record": null
+  },
+  {
+   "team": "Ninjas in Pyjamas",
+   "seed": 11,
+   "p": {
+    "3-0": 0.02361,
+    "advance": 0.20593,
+    "0-3": 0.24883
+   },
+   "records": {
+    "3-0": 0.02361,
+    "3-1": 0.08147,
+    "3-2": 0.12446,
+    "2-3": 0.22905,
+    "1-3": 0.29258,
+    "0-3": 0.24883
+   },
+   "actual_record": null,
+   "p_actual_record": null
+  },
+  {
+   "team": "1win",
+   "seed": 12,
+   "p": {
+    "3-0": 0.04037,
+    "advance": 0.28587,
+    "0-3": 0.16648
+   },
+   "records": {
+    "3-0": 0.04037,
+    "3-1": 0.11672,
+    "3-2": 0.16915,
+    "2-3": 0.24861,
+    "1-3": 0.25867,
+    "0-3": 0.16648
+   },
+   "actual_record": null,
+   "p_actual_record": null
+  },
+  {
+   "team": "Astralis",
+   "seed": 13,
+   "p": {
+    "3-0": 0.02004,
+    "advance": 0.19033,
+    "0-3": 0.27122
+   },
+   "records": {
+    "3-0": 0.02004,
+    "3-1": 0.07264,
+    "3-2": 0.11769,
+    "2-3": 0.22015,
+    "1-3": 0.29826,
+    "0-3": 0.27122
+   },
+   "actual_record": null,
+   "p_actual_record": null
+  },
+  {
+   "team": "Nemiga",
+   "seed": 14,
+   "p": {
+    "3-0": 0.03476,
+    "advance": 0.24244,
+    "0-3": 0.19276
+   },
+   "records": {
+    "3-0": 0.03476,
+    "3-1": 0.09428,
+    "3-2": 0.14816,
+    "2-3": 0.24669,
+    "1-3": 0.28335,
+    "0-3": 0.19276
+   },
+   "actual_record": null,
+   "p_actual_record": null
+  },
+  {
+   "team": "100 Thieves",
+   "seed": 15,
+   "p": {
+    "3-0": 0.02283,
+    "advance": 0.19064,
+    "0-3": 0.2666
+   },
+   "records": {
+    "3-0": 0.02283,
+    "3-1": 0.07055,
+    "3-2": 0.12009,
+    "2-3": 0.22148,
+    "1-3": 0.29845,
+    "0-3": 0.2666
+   },
+   "actual_record": null,
+   "p_actual_record": null
+  },
+  {
+   "team": "Natus Vincere",
+   "seed": 16,
+   "p": {
+    "3-0": 0.1202,
+    "advance": 0.48301,
+    "0-3": 0.06677
+   },
+   "records": {
+    "3-0": 0.1202,
+    "3-1": 0.22554,
+    "3-2": 0.25747,
+    "2-3": 0.18456,
+    "1-3": 0.14546,
+    "0-3": 0.06677
+   },
+   "actual_record": null,
+   "p_actual_record": null
+  }
+ ],
+ "cards": [
+  {
+   "name": "Optimizer #1",
+   "source": "optimizer",
+   "link": "",
+   "picks": {
+    "3-0": [
+     "Vitality",
+     "Spirit"
+    ],
+    "0-3": [
+     "Astralis",
+     "100 Thieves"
+    ],
+    "advance": [
+     "MOUZ",
+     "FURIA",
+     "Aurora",
+     "Falcons",
+     "FUT",
+     "Natus Vincere"
+    ]
+   },
+   "pre": {
+    "p5": 0.4183,
+    "p6": 0.1904,
+    "expected": 4.20753,
+    "se5": 0.0015598881690685395,
+    "distribution": [
+     178,
+     2488,
+     9872,
+     19801,
+     25831,
+     22790,
+     13030,
+     4608,
+     1223,
+     166,
+     13
+    ],
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766
+     },
+     {
+      "category": "0-3",
+      "team": "Astralis",
+      "p_correct": 0.27122
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542
+     },
+     {
+      "category": "Advance",
+      "team": "Natus Vincere",
+      "p_correct": 0.48301
+     }
+    ],
+    "overlap": {
+     "identical": 10,
+     "other_slot": 0
+    },
+    "differences": [],
+    "label": "optimizer pick",
+    "label_parts": [
+     "optimizer pick"
+    ]
+   },
+   "post": null
+  },
+  {
+   "name": "Seed chalk",
+   "source": "seed chalk",
+   "link": "",
+   "picks": {
+    "3-0": [
+     "MOUZ",
+     "Vitality"
+    ],
+    "0-3": [
+     "100 Thieves",
+     "Natus Vincere"
+    ],
+    "advance": [
+     "FURIA",
+     "Aurora",
+     "Spirit",
+     "BETBOOM",
+     "Falcons",
+     "Legacy"
+    ]
+   },
+   "pre": {
+    "p5": 0.25727,
+    "p6": 0.09933,
+    "expected": 3.61286,
+    "se5": 0.0013823246619372744,
+    "distribution": [
+     495,
+     5387,
+     16740,
+     26083,
+     25568,
+     15794,
+     7181,
+     2226,
+     478,
+     44,
+     4
+    ],
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "MOUZ",
+      "p_correct": 0.25708
+     },
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666
+     },
+     {
+      "category": "0-3",
+      "team": "Natus Vincere",
+      "p_correct": 0.06677
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782
+     },
+     {
+      "category": "Advance",
+      "team": "Spirit",
+      "p_correct": 0.53694
+     },
+     {
+      "category": "Advance",
+      "team": "BETBOOM",
+      "p_correct": 0.37339
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171
+     },
+     {
+      "category": "Advance",
+      "team": "Legacy",
+      "p_correct": 0.23709
+     }
+    ],
+    "overlap": {
+     "identical": 5,
+     "other_slot": 3
+    },
+    "differences": [
+     {
+      "change": "Advance: Legacy → Natus Vincere (Natus Vincere leaves 0-3, Legacy takes its place)",
+      "gain": 0.09283999999999998
+     },
+     {
+      "change": "3-0: MOUZ → Spirit (Spirit leaves Advance, MOUZ takes its place)",
+      "gain": 0.029490000000000016
+     },
+     {
+      "change": "0-3: Legacy → Astralis",
+      "gain": 0.02557999999999999
+     },
+     {
+      "change": "Advance: BETBOOM → FUT",
+      "gain": 0.01312000000000002
+     }
+    ],
+    "label": "seed chalk",
+    "label_parts": [
+     "seed chalk"
+    ]
+   },
+   "post": null
+  },
+  {
+   "name": "Optimizer #2",
+   "source": "optimizer",
+   "link": "",
+   "picks": {
+    "3-0": [
+     "Vitality",
+     "Spirit"
+    ],
+    "0-3": [
+     "Ninjas in Pyjamas",
+     "Astralis"
+    ],
+    "advance": [
+     "MOUZ",
+     "FURIA",
+     "Aurora",
+     "Falcons",
+     "FUT",
+     "Natus Vincere"
+    ]
+   },
+   "pre": {
+    "p5": 0.41213,
+    "p6": 0.18533,
+    "expected": 4.18976,
+    "se5": 0.0015565309605015893,
+    "distribution": [
+     157,
+     2357,
+     10142,
+     19919,
+     26212,
+     22680,
+     12813,
+     4437,
+     1161,
+     115,
+     7
+    ],
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766
+     },
+     {
+      "category": "0-3",
+      "team": "Ninjas in Pyjamas",
+      "p_correct": 0.24883
+     },
+     {
+      "category": "0-3",
+      "team": "Astralis",
+      "p_correct": 0.27122
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542
+     },
+     {
+      "category": "Advance",
+      "team": "Natus Vincere",
+      "p_correct": 0.48301
+     }
+    ],
+    "overlap": {
+     "identical": 9,
+     "other_slot": 0
+    },
+    "differences": [
+     {
+      "change": "0-3: Ninjas in Pyjamas → 100 Thieves",
+      "gain": 0.006170000000000009
+     }
+    ],
+    "label": "one surprise 0-3",
+    "label_parts": [
+     "one surprise 0-3"
+    ]
+   },
+   "post": null
+  },
+  {
+   "name": "Optimizer #3",
+   "source": "optimizer",
+   "link": "",
+   "picks": {
+    "3-0": [
+     "Vitality",
+     "Spirit"
+    ],
+    "0-3": [
+     "Ninjas in Pyjamas",
+     "100 Thieves"
+    ],
+    "advance": [
+     "MOUZ",
+     "FURIA",
+     "Aurora",
+     "Falcons",
+     "FUT",
+     "Natus Vincere"
+    ]
+   },
+   "pre": {
+    "p5": 0.40769,
+    "p6": 0.18039,
+    "expected": 4.18514,
+    "se5": 0.0015539590210169637,
+    "distribution": [
+     159,
+     2364,
+     9670,
+     19998,
+     27040,
+     22730,
+     12523,
+     4407,
+     964,
+     143,
+     2
+    ],
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766
+     },
+     {
+      "category": "0-3",
+      "team": "Ninjas in Pyjamas",
+      "p_correct": 0.24883
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542
+     },
+     {
+      "category": "Advance",
+      "team": "Natus Vincere",
+      "p_correct": 0.48301
+     }
+    ],
+    "overlap": {
+     "identical": 9,
+     "other_slot": 0
+    },
+    "differences": [
+     {
+      "change": "0-3: Ninjas in Pyjamas → Astralis",
+      "gain": 0.010610000000000008
+     }
+    ],
+    "label": "one surprise 0-3",
+    "label_parts": [
+     "one surprise 0-3"
+    ]
+   },
+   "post": null
+  },
+  {
+   "name": "Optimizer #4",
+   "source": "optimizer",
+   "link": "",
+   "picks": {
+    "3-0": [
+     "Vitality",
+     "Spirit"
+    ],
+    "0-3": [
+     "G2",
+     "Astralis"
+    ],
+    "advance": [
+     "MOUZ",
+     "FURIA",
+     "Aurora",
+     "Falcons",
+     "FUT",
+     "Natus Vincere"
+    ]
+   },
+   "pre": {
+    "p5": 0.40767,
+    "p6": 0.18175,
+    "expected": 4.15685,
+    "se5": 0.00155394713906233,
+    "distribution": [
+     181,
+     2651,
+     10693,
+     20451,
+     25257,
+     22592,
+     12560,
+     4197,
+     1206,
+     200,
+     12
+    ],
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766
+     },
+     {
+      "category": "0-3",
+      "team": "G2",
+      "p_correct": 0.21592
+     },
+     {
+      "category": "0-3",
+      "team": "Astralis",
+      "p_correct": 0.27122
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542
+     },
+     {
+      "category": "Advance",
+      "team": "Natus Vincere",
+      "p_correct": 0.48301
+     }
+    ],
+    "overlap": {
+     "identical": 9,
+     "other_slot": 0
+    },
+    "differences": [
+     {
+      "change": "0-3: G2 → 100 Thieves",
+      "gain": 0.010630000000000028
+     }
+    ],
+    "label": "one surprise 0-3",
+    "label_parts": [
+     "one surprise 0-3"
+    ]
+   },
+   "post": null
+  },
+  {
+   "name": "Optimizer #5",
+   "source": "optimizer",
+   "link": "",
+   "picks": {
+    "3-0": [
+     "Vitality",
+     "Spirit"
+    ],
+    "0-3": [
+     "Astralis",
+     "100 Thieves"
+    ],
+    "advance": [
+     "MOUZ",
+     "FURIA",
+     "Aurora",
+     "BETBOOM",
+     "Falcons",
+     "Natus Vincere"
+    ]
+   },
+   "pre": {
+    "p5": 0.40518,
+    "p6": 0.17752,
+    "expected": 4.1555,
+    "se5": 0.0015524469961966496,
+    "distribution": [
+     165,
+     2527,
+     10475,
+     20279,
+     26036,
+     22766,
+     12326,
+     4259,
+     1014,
+     149,
+     4
+    ],
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766
+     },
+     {
+      "category": "0-3",
+      "team": "Astralis",
+      "p_correct": 0.27122
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782
+     },
+     {
+      "category": "Advance",
+      "team": "BETBOOM",
+      "p_correct": 0.37339
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171
+     },
+     {
+      "category": "Advance",
+      "team": "Natus Vincere",
+      "p_correct": 0.48301
+     }
+    ],
+    "overlap": {
+     "identical": 9,
+     "other_slot": 0
+    },
+    "differences": [
+     {
+      "change": "Advance: BETBOOM → FUT",
+      "gain": 0.01312000000000002
+     }
+    ],
+    "label": "chalk",
+    "label_parts": []
+   },
+   "post": null
+  },
+  {
+   "name": "Book favourites",
+   "source": "common method",
+   "link": "",
+   "picks": {
+    "3-0": [
+     "Vitality",
+     "Spirit"
+    ],
+    "0-3": [
+     "Astralis",
+     "100 Thieves"
+    ],
+    "advance": [
+     "MOUZ",
+     "FURIA",
+     "Aurora",
+     "Falcons",
+     "FUT",
+     "Natus Vincere"
+    ]
+   },
+   "pre": {
+    "p5": 0.4183,
+    "p6": 0.1904,
+    "expected": 4.20753,
+    "se5": 0.0015598881690685395,
+    "distribution": [
+     178,
+     2488,
+     9872,
+     19801,
+     25831,
+     22790,
+     13030,
+     4608,
+     1223,
+     166,
+     13
+    ],
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766
+     },
+     {
+      "category": "0-3",
+      "team": "Astralis",
+      "p_correct": 0.27122
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542
+     },
+     {
+      "category": "Advance",
+      "team": "Natus Vincere",
+      "p_correct": 0.48301
+     }
+    ],
+    "overlap": {
+     "identical": 10,
+     "other_slot": 0
+    },
+    "differences": [],
+    "label": "optimizer pick",
+    "label_parts": [
+     "optimizer pick"
+    ]
+   },
+   "post": null
+  },
+  {
+   "name": "Me A",
+   "source": "me",
+   "link": "",
+   "picks": {
+    "3-0": [
+     "MOUZ",
+     "Vitality"
+    ],
+    "0-3": [
+     "Nemiga",
+     "100 Thieves"
+    ],
+    "advance": [
+     "FURIA",
+     "Spirit",
+     "BETBOOM",
+     "Falcons",
+     "FUT",
+     "G2"
+    ]
+   },
+   "pre": {
+    "p5": 0.27819,
+    "p6": 0.10645,
+    "expected": 3.71485,
+    "se5": 0.0014170403095889687,
+    "distribution": [
+     471,
+     4406,
+     14730,
+     25892,
+     26682,
+     17174,
+     7734,
+     2399,
+     461,
+     50,
+     1
+    ],
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "MOUZ",
+      "p_correct": 0.25708
+     },
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694
+     },
+     {
+      "category": "0-3",
+      "team": "Nemiga",
+      "p_correct": 0.19276
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067
+     },
+     {
+      "category": "Advance",
+      "team": "Spirit",
+      "p_correct": 0.53694
+     },
+     {
+      "category": "Advance",
+      "team": "BETBOOM",
+      "p_correct": 0.37339
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542
+     },
+     {
+      "category": "Advance",
+      "team": "G2",
+      "p_correct": 0.24549
+     }
+    ],
+    "overlap": {
+     "identical": 5,
+     "other_slot": 2
+    },
+    "differences": [
+     {
+      "change": "Advance: G2 → Natus Vincere",
+      "gain": 0.061429999999999985
+     },
+     {
+      "change": "3-0: MOUZ → Spirit (Spirit leaves Advance, MOUZ takes its place)",
+      "gain": 0.03138000000000002
+     },
+     {
+      "change": "0-3: Nemiga → Astralis",
+      "gain": 0.024270000000000014
+     },
+     {
+      "change": "Advance: BETBOOM → Aurora",
+      "gain": 0.023029999999999995
+     }
+    ],
+    "label": "one dark horse to 3-0; one surprise 0-3; contrarian advances; 3-0 favourite in Advance",
+    "label_parts": [
+     "one dark horse to 3-0",
+     "one surprise 0-3",
+     "contrarian advances",
+     "3-0 favourite in Advance"
+    ]
+   },
+   "post": null
+  },
+  {
+   "name": "Me B",
+   "source": "me",
+   "link": "",
+   "picks": {
+    "3-0": [
+     "MOUZ",
+     "Vitality"
+    ],
+    "0-3": [
+     "100 Thieves",
+     "Natus Vincere"
+    ],
+    "advance": [
+     "FURIA",
+     "Aurora",
+     "Spirit",
+     "BETBOOM",
+     "Falcons",
+     "G2"
+    ]
+   },
+   "pre": {
+    "p5": 0.25548,
+    "p6": 0.09457,
+    "expected": 3.62126,
+    "se5": 0.0013791663046928025,
+    "distribution": [
+     495,
+     5005,
+     16194,
+     26595,
+     26163,
+     16091,
+     6889,
+     2081,
+     447,
+     36,
+     4
+    ],
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "MOUZ",
+      "p_correct": 0.25708
+     },
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666
+     },
+     {
+      "category": "0-3",
+      "team": "Natus Vincere",
+      "p_correct": 0.06677
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782
+     },
+     {
+      "category": "Advance",
+      "team": "Spirit",
+      "p_correct": 0.53694
+     },
+     {
+      "category": "Advance",
+      "team": "BETBOOM",
+      "p_correct": 0.37339
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171
+     },
+     {
+      "category": "Advance",
+      "team": "G2",
+      "p_correct": 0.24549
+     }
+    ],
+    "overlap": {
+     "identical": 5,
+     "other_slot": 3
+    },
+    "differences": [
+     {
+      "change": "Advance: G2 → Natus Vincere (Natus Vincere leaves 0-3, G2 takes its place)",
+      "gain": 0.10286000000000001
+     },
+     {
+      "change": "3-0: MOUZ → Spirit (Spirit leaves Advance, MOUZ takes its place)",
+      "gain": 0.029189999999999994
+     },
+     {
+      "change": "0-3: G2 → Astralis",
+      "gain": 0.01765
+     },
+     {
+      "change": "Advance: BETBOOM → FUT",
+      "gain": 0.01312000000000002
+     }
+    ],
+    "label": "one dark horse to 3-0; one surprise 0-3; 3-0 favourite in Advance",
+    "label_parts": [
+     "one dark horse to 3-0",
+     "one surprise 0-3",
+     "3-0 favourite in Advance"
+    ]
+   },
+   "post": null
+  },
+  {
+   "name": "V1",
+   "source": "me-variant",
+   "link": "",
+   "picks": {
+    "3-0": [
+     "MOUZ",
+     "Vitality"
+    ],
+    "0-3": [
+     "Astralis",
+     "100 Thieves"
+    ],
+    "advance": [
+     "FURIA",
+     "Aurora",
+     "Spirit",
+     "Falcons",
+     "FUT",
+     "Natus Vincere"
+    ]
+   },
+   "pre": {
+    "p5": 0.38047,
+    "p6": 0.16713,
+    "expected": 4.11526,
+    "se5": 0.0015352933892256555,
+    "distribution": [
+     125,
+     2229,
+     10311,
+     22123,
+     27165,
+     21334,
+     11385,
+     4126,
+     1038,
+     160,
+     4
+    ],
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "MOUZ",
+      "p_correct": 0.25708
+     },
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694
+     },
+     {
+      "category": "0-3",
+      "team": "Astralis",
+      "p_correct": 0.27122
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782
+     },
+     {
+      "category": "Advance",
+      "team": "Spirit",
+      "p_correct": 0.53694
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542
+     },
+     {
+      "category": "Advance",
+      "team": "Natus Vincere",
+      "p_correct": 0.48301
+     }
+    ],
+    "overlap": {
+     "identical": 8,
+     "other_slot": 2
+    },
+    "differences": [
+     {
+      "change": "3-0: MOUZ → Spirit (Spirit leaves Advance, MOUZ takes its place)",
+      "gain": 0.03783000000000003
+     }
+    ],
+    "label": "one dark horse to 3-0; 3-0 favourite in Advance",
+    "label_parts": [
+     "one dark horse to 3-0",
+     "3-0 favourite in Advance"
+    ]
+   },
+   "post": null
+  },
+  {
+   "name": "V2",
+   "source": "me-variant",
+   "link": "",
+   "picks": {
+    "3-0": [
+     "Vitality",
+     "Spirit"
+    ],
+    "0-3": [
+     "Ninjas in Pyjamas",
+     "100 Thieves"
+    ],
+    "advance": [
+     "MOUZ",
+     "FURIA",
+     "Aurora",
+     "Falcons",
+     "FUT",
+     "Natus Vincere"
+    ]
+   },
+   "pre": {
+    "p5": 0.40769,
+    "p6": 0.18039,
+    "expected": 4.18514,
+    "se5": 0.0015539590210169637,
+    "distribution": [
+     159,
+     2364,
+     9670,
+     19998,
+     27040,
+     22730,
+     12523,
+     4407,
+     964,
+     143,
+     2
+    ],
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766
+     },
+     {
+      "category": "0-3",
+      "team": "Ninjas in Pyjamas",
+      "p_correct": 0.24883
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542
+     },
+     {
+      "category": "Advance",
+      "team": "Natus Vincere",
+      "p_correct": 0.48301
+     }
+    ],
+    "overlap": {
+     "identical": 9,
+     "other_slot": 0
+    },
+    "differences": [
+     {
+      "change": "0-3: Ninjas in Pyjamas → Astralis",
+      "gain": 0.010610000000000008
+     }
+    ],
+    "label": "one surprise 0-3",
+    "label_parts": [
+     "one surprise 0-3"
+    ]
+   },
+   "post": null
+  },
+  {
+   "name": "V3",
+   "source": "me-variant",
+   "link": "",
+   "picks": {
+    "3-0": [
+     "Vitality",
+     "Spirit"
+    ],
+    "0-3": [
+     "Astralis",
+     "100 Thieves"
+    ],
+    "advance": [
+     "MOUZ",
+     "FURIA",
+     "Aurora",
+     "BETBOOM",
+     "Falcons",
+     "FUT"
+    ]
+   },
+   "pre": {
+    "p5": 0.39007,
+    "p6": 0.17,
+    "expected": 4.09791,
+    "se5": 0.0015424506316248827,
+    "distribution": [
+     235,
+     2981,
+     10931,
+     20858,
+     25988,
+     22007,
+     11929,
+     3922,
+     993,
+     145,
+     11
+    ],
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766
+     },
+     {
+      "category": "0-3",
+      "team": "Astralis",
+      "p_correct": 0.27122
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782
+     },
+     {
+      "category": "Advance",
+      "team": "BETBOOM",
+      "p_correct": 0.37339
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542
+     }
+    ],
+    "overlap": {
+     "identical": 9,
+     "other_slot": 0
+    },
+    "differences": [
+     {
+      "change": "Advance: BETBOOM → Natus Vincere",
+      "gain": 0.028230000000000033
+     }
+    ],
+    "label": "chalk",
+    "label_parts": []
+   },
+   "post": null
+  },
+  {
+   "name": "V4",
+   "source": "me-variant",
+   "link": "",
+   "picks": {
+    "3-0": [
+     "Vitality",
+     "Spirit"
+    ],
+    "0-3": [
+     "Astralis",
+     "100 Thieves"
+    ],
+    "advance": [
+     "MOUZ",
+     "FURIA",
+     "Aurora",
+     "Falcons",
+     "FUT",
+     "G2"
+    ]
+   },
+   "pre": {
+    "p5": 0.35317,
+    "p6": 0.14598,
+    "expected": 3.97001,
+    "se5": 0.0015114263167617533,
+    "distribution": [
+     314,
+     3584,
+     11841,
+     22217,
+     26727,
+     20719,
+     10548,
+     3198,
+     766,
+     81,
+     5
+    ],
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766
+     },
+     {
+      "category": "0-3",
+      "team": "Astralis",
+      "p_correct": 0.27122
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542
+     },
+     {
+      "category": "Advance",
+      "team": "G2",
+      "p_correct": 0.24549
+     }
+    ],
+    "overlap": {
+     "identical": 9,
+     "other_slot": 0
+    },
+    "differences": [
+     {
+      "change": "Advance: G2 → Natus Vincere",
+      "gain": 0.06513000000000002
+     }
+    ],
+    "label": "chalk",
+    "label_parts": []
+   },
+   "post": null
+  },
+  {
+   "name": "V5",
+   "source": "me-variant",
+   "link": "",
+   "picks": {
+    "3-0": [
+     "MOUZ",
+     "Vitality"
+    ],
+    "0-3": [
+     "Ninjas in Pyjamas",
+     "100 Thieves"
+    ],
+    "advance": [
+     "FURIA",
+     "Aurora",
+     "Spirit",
+     "BETBOOM",
+     "Falcons",
+     "FUT"
+    ]
+   },
+   "pre": {
+    "p5": 0.34693,
+    "p6": 0.14749,
+    "expected": 3.98325,
+    "se5": 0.0015052228243685386,
+    "distribution": [
+     215,
+     2961,
+     11840,
+     23351,
+     26940,
+     19944,
+     10184,
+     3576,
+     888,
+     99,
+     2
+    ],
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "MOUZ",
+      "p_correct": 0.25708
+     },
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694
+     },
+     {
+      "category": "0-3",
+      "team": "Ninjas in Pyjamas",
+      "p_correct": 0.24883
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782
+     },
+     {
+      "category": "Advance",
+      "team": "Spirit",
+      "p_correct": 0.53694
+     },
+     {
+      "category": "Advance",
+      "team": "BETBOOM",
+      "p_correct": 0.37339
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542
+     }
+    ],
+    "overlap": {
+     "identical": 6,
+     "other_slot": 2
+    },
+    "differences": [
+     {
+      "change": "3-0: MOUZ → Spirit (Spirit leaves Advance, MOUZ takes its place)",
+      "gain": 0.03364
+     },
+     {
+      "change": "Advance: BETBOOM → Natus Vincere",
+      "gain": 0.027119999999999977
+     },
+     {
+      "change": "0-3: Ninjas in Pyjamas → Astralis",
+      "gain": 0.010610000000000008
+     }
+    ],
+    "label": "one dark horse to 3-0; one surprise 0-3; 3-0 favourite in Advance",
+    "label_parts": [
+     "one dark horse to 3-0",
+     "one surprise 0-3",
+     "3-0 favourite in Advance"
+    ]
+   },
+   "post": null
+  },
+  {
+   "name": "V6",
+   "source": "me-variant",
+   "link": "",
+   "picks": {
+    "3-0": [
+     "Vitality",
+     "Spirit"
+    ],
+    "0-3": [
+     "Nemiga",
+     "100 Thieves"
+    ],
+    "advance": [
+     "MOUZ",
+     "FURIA",
+     "Aurora",
+     "Falcons",
+     "FUT",
+     "Natus Vincere"
+    ]
+   },
+   "pre": {
+    "p5": 0.39254,
+    "p6": 0.17089,
+    "expected": 4.12907,
+    "se5": 0.0015441902356898908,
+    "distribution": [
+     178,
+     2603,
+     10358,
+     20532,
+     27075,
+     22165,
+     11966,
+     4037,
+     970,
+     108,
+     8
+    ],
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766
+     },
+     {
+      "category": "0-3",
+      "team": "Nemiga",
+      "p_correct": 0.19276
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542
+     },
+     {
+      "category": "Advance",
+      "team": "Natus Vincere",
+      "p_correct": 0.48301
+     }
+    ],
+    "overlap": {
+     "identical": 9,
+     "other_slot": 0
+    },
+    "differences": [
+     {
+      "change": "0-3: Nemiga → Astralis",
+      "gain": 0.025760000000000005
+     }
+    ],
+    "label": "one surprise 0-3",
+    "label_parts": [
+     "one surprise 0-3"
+    ]
+   },
+   "post": null
+  },
+  {
+   "name": "Mine (submitted)",
+   "source": "me",
+   "link": "",
+   "picks": {
+    "3-0": [
+     "Vitality",
+     "Spirit"
+    ],
+    "0-3": [
+     "Nemiga",
+     "100 Thieves"
+    ],
+    "advance": [
+     "MOUZ",
+     "FURIA",
+     "BETBOOM",
+     "Falcons",
+     "FUT",
+     "G2"
+    ]
+   },
+   "pre": {
+    "p5": 0.30647,
+    "p6": 0.11474,
+    "expected": 3.80712,
+    "se5": 0.0014578962209293226,
+    "distribution": [
+     458,
+     4238,
+     13258,
+     23989,
+     27410,
+     19173,
+     8451,
+     2463,
+     502,
+     57,
+     1
+    ],
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766
+     },
+     {
+      "category": "0-3",
+      "team": "Nemiga",
+      "p_correct": 0.19276
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067
+     },
+     {
+      "category": "Advance",
+      "team": "BETBOOM",
+      "p_correct": 0.37339
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542
+     },
+     {
+      "category": "Advance",
+      "team": "G2",
+      "p_correct": 0.24549
+     }
+    ],
+    "overlap": {
+     "identical": 7,
+     "other_slot": 0
+    },
+    "differences": [
+     {
+      "change": "Advance: G2 → Natus Vincere",
+      "gain": 0.06452999999999998
+     },
+     {
+      "change": "0-3: Nemiga → Astralis",
+      "gain": 0.024270000000000014
+     },
+     {
+      "change": "Advance: BETBOOM → Aurora",
+      "gain": 0.023029999999999995
+     }
+    ],
+    "label": "one surprise 0-3; contrarian advances",
+    "label_parts": [
+     "one surprise 0-3",
+     "contrarian advances"
+    ]
+   },
+   "post": null
+  }
+ ],
+ "results": null
+}
