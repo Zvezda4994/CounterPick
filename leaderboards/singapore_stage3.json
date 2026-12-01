@@ -2033,35 +2033,35 @@
      "Spirit"
     ],
     "0-3": [
-     "Nemiga",
+     "Astralis",
      "100 Thieves"
     ],
     "advance": [
      "MOUZ",
      "FURIA",
-     "BETBOOM",
+     "Aurora",
      "Falcons",
      "FUT",
-     "G2"
+     "Natus Vincere"
     ]
    },
    "pre": {
-    "p5": 0.30647,
-    "p6": 0.11474,
-    "expected": 3.80712,
-    "se5": 0.0014578962209293226,
+    "p5": 0.4183,
+    "p6": 0.1904,
+    "expected": 4.20753,
+    "se5": 0.0015598881690685395,
     "distribution": [
-     458,
-     4238,
-     13258,
-     23989,
-     27410,
-     19173,
-     8451,
-     2463,
-     502,
-     57,
-     1
+     178,
+     2488,
+     9872,
+     19801,
+     25831,
+     22790,
+     13030,
+     4608,
+     1223,
+     166,
+     13
     ],
     "picks": [
      {
@@ -2076,8 +2076,8 @@
      },
      {
       "category": "0-3",
-      "team": "Nemiga",
-      "p_correct": 0.19276
+      "team": "Astralis",
+      "p_correct": 0.27122
      },
      {
       "category": "0-3",
@@ -2096,8 +2096,8 @@
      },
      {
       "category": "Advance",
-      "team": "BETBOOM",
-      "p_correct": 0.37339
+      "team": "Aurora",
+      "p_correct": 0.45782
      },
      {
       "category": "Advance",
@@ -2111,32 +2111,18 @@
      },
      {
       "category": "Advance",
-      "team": "G2",
-      "p_correct": 0.24549
+      "team": "Natus Vincere",
+      "p_correct": 0.48301
      }
     ],
     "overlap": {
-     "identical": 7,
+     "identical": 10,
      "other_slot": 0
     },
-    "differences": [
-     {
-      "change": "Advance: G2 → Natus Vincere",
-      "gain": 0.06452999999999998
-     },
-     {
-      "change": "0-3: Nemiga → Astralis",
-      "gain": 0.024270000000000014
-     },
-     {
-      "change": "Advance: BETBOOM → Aurora",
-      "gain": 0.023029999999999995
-     }
-    ],
-    "label": "one surprise 0-3; contrarian advances",
+    "differences": [],
+    "label": "optimizer pick",
     "label_parts": [
-     "one surprise 0-3",
-     "contrarian advances"
+     "optimizer pick"
     ]
    },
    "post": null

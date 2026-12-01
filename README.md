@@ -118,18 +118,18 @@ Full analysis: [leaderboards/singapore_stage2.md](leaderboards/singapore_stage2.
 | # | Card | Source | Approach | Overlap | P(≥5) | P(≥6) | E[correct] | Correct | Cleared |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | Book favourites | common method | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | – | – |
-| 2 | Optimizer #1 | optimizer | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | – | – |
-| 3 | Optimizer #2 | optimizer | one surprise 0-3 | 9/10 | 41.2% | 18.5% | 4.19 | – | – |
-| 4 | Optimizer #3 | optimizer | one surprise 0-3 | 9/10 | 40.8% | 18.0% | 4.19 | – | – |
-| 5 | V2 | me-variant | one surprise 0-3 | 9/10 | 40.8% | 18.0% | 4.19 | – | – |
-| 6 | Optimizer #4 | optimizer | one surprise 0-3 | 9/10 | 40.8% | 18.2% | 4.16 | – | – |
-| 7 | Optimizer #5 | optimizer | chalk | 9/10 | 40.5% | 17.8% | 4.16 | – | – |
-| 8 | V6 | me-variant | one surprise 0-3 | 9/10 | 39.3% | 17.1% | 4.13 | – | – |
-| 9 | V3 | me-variant | chalk | 9/10 | 39.0% | 17.0% | 4.10 | – | – |
-| 10 | V1 | me-variant | one dark horse to 3-0; 3-0 favourite in Advance | 8/10 | 38.0% | 16.7% | 4.12 | – | – |
-| 11 | V4 | me-variant | chalk | 9/10 | 35.3% | 14.6% | 3.97 | – | – |
-| 12 | V5 | me-variant | one dark horse to 3-0; one surprise 0-3; 3-0 favourite in Advance | 6/10 | 34.7% | 14.7% | 3.98 | – | – |
-| 13 | Mine (submitted) | me | one surprise 0-3; contrarian advances | 7/10 | 30.6% | 11.5% | 3.81 | – | – |
+| 2 | Mine (submitted) | me | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | – | – |
+| 3 | Optimizer #1 | optimizer | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | – | – |
+| 4 | Optimizer #2 | optimizer | one surprise 0-3 | 9/10 | 41.2% | 18.5% | 4.19 | – | – |
+| 5 | Optimizer #3 | optimizer | one surprise 0-3 | 9/10 | 40.8% | 18.0% | 4.19 | – | – |
+| 6 | V2 | me-variant | one surprise 0-3 | 9/10 | 40.8% | 18.0% | 4.19 | – | – |
+| 7 | Optimizer #4 | optimizer | one surprise 0-3 | 9/10 | 40.8% | 18.2% | 4.16 | – | – |
+| 8 | Optimizer #5 | optimizer | chalk | 9/10 | 40.5% | 17.8% | 4.16 | – | – |
+| 9 | V6 | me-variant | one surprise 0-3 | 9/10 | 39.3% | 17.1% | 4.13 | – | – |
+| 10 | V3 | me-variant | chalk | 9/10 | 39.0% | 17.0% | 4.10 | – | – |
+| 11 | V1 | me-variant | one dark horse to 3-0; 3-0 favourite in Advance | 8/10 | 38.0% | 16.7% | 4.12 | – | – |
+| 12 | V4 | me-variant | chalk | 9/10 | 35.3% | 14.6% | 3.97 | – | – |
+| 13 | V5 | me-variant | one dark horse to 3-0; one surprise 0-3; 3-0 favourite in Advance | 6/10 | 34.7% | 14.7% | 3.98 | – | – |
 | 14 | Me A | me | one dark horse to 3-0; one surprise 0-3; contrarian advances; 3-0 favourite in Advance | 5/10 | 27.8% | 10.6% | 3.71 | – | – |
 | 15 | Seed chalk | seed chalk | seed chalk | 5/10 | 25.7% | 9.9% | 3.61 | – | – |
 | 16 | Me B | me | one dark horse to 3-0; one surprise 0-3; 3-0 favourite in Advance | 5/10 | 25.5% | 9.5% | 3.62 | – | – |

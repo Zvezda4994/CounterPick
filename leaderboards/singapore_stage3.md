@@ -5,18 +5,18 @@ Scored before lock on `snapshots/singapore_stage3.json` (frozen 2026-12-01T21:02
 | # | Card | Source | Approach | Overlap | P(≥5) | P(≥6) | E[correct] | Correct | Cleared |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | Book favourites | common method | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | – | – |
-| 2 | Optimizer #1 | optimizer | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | – | – |
-| 3 | Optimizer #2 | optimizer | one surprise 0-3 | 9/10 | 41.2% | 18.5% | 4.19 | – | – |
-| 4 | Optimizer #3 | optimizer | one surprise 0-3 | 9/10 | 40.8% | 18.0% | 4.19 | – | – |
-| 5 | V2 | me-variant | one surprise 0-3 | 9/10 | 40.8% | 18.0% | 4.19 | – | – |
-| 6 | Optimizer #4 | optimizer | one surprise 0-3 | 9/10 | 40.8% | 18.2% | 4.16 | – | – |
-| 7 | Optimizer #5 | optimizer | chalk | 9/10 | 40.5% | 17.8% | 4.16 | – | – |
-| 8 | V6 | me-variant | one surprise 0-3 | 9/10 | 39.3% | 17.1% | 4.13 | – | – |
-| 9 | V3 | me-variant | chalk | 9/10 | 39.0% | 17.0% | 4.10 | – | – |
-| 10 | V1 | me-variant | one dark horse to 3-0; 3-0 favourite in Advance | 8/10 | 38.0% | 16.7% | 4.12 | – | – |
-| 11 | V4 | me-variant | chalk | 9/10 | 35.3% | 14.6% | 3.97 | – | – |
-| 12 | V5 | me-variant | one dark horse to 3-0; one surprise 0-3; 3-0 favourite in Advance | 6/10 | 34.7% | 14.7% | 3.98 | – | – |
-| 13 | Mine (submitted) | me | one surprise 0-3; contrarian advances | 7/10 | 30.6% | 11.5% | 3.81 | – | – |
+| 2 | Mine (submitted) | me | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | – | – |
+| 3 | Optimizer #1 | optimizer | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | – | – |
+| 4 | Optimizer #2 | optimizer | one surprise 0-3 | 9/10 | 41.2% | 18.5% | 4.19 | – | – |
+| 5 | Optimizer #3 | optimizer | one surprise 0-3 | 9/10 | 40.8% | 18.0% | 4.19 | – | – |
+| 6 | V2 | me-variant | one surprise 0-3 | 9/10 | 40.8% | 18.0% | 4.19 | – | – |
+| 7 | Optimizer #4 | optimizer | one surprise 0-3 | 9/10 | 40.8% | 18.2% | 4.16 | – | – |
+| 8 | Optimizer #5 | optimizer | chalk | 9/10 | 40.5% | 17.8% | 4.16 | – | – |
+| 9 | V6 | me-variant | one surprise 0-3 | 9/10 | 39.3% | 17.1% | 4.13 | – | – |
+| 10 | V3 | me-variant | chalk | 9/10 | 39.0% | 17.0% | 4.10 | – | – |
+| 11 | V1 | me-variant | one dark horse to 3-0; 3-0 favourite in Advance | 8/10 | 38.0% | 16.7% | 4.12 | – | – |
+| 12 | V4 | me-variant | chalk | 9/10 | 35.3% | 14.6% | 3.97 | – | – |
+| 13 | V5 | me-variant | one dark horse to 3-0; one surprise 0-3; 3-0 favourite in Advance | 6/10 | 34.7% | 14.7% | 3.98 | – | – |
 | 14 | Me A | me | one dark horse to 3-0; one surprise 0-3; contrarian advances; 3-0 favourite in Advance | 5/10 | 27.8% | 10.6% | 3.71 | – | – |
 | 15 | Seed chalk | seed chalk | seed chalk | 5/10 | 25.7% | 9.9% | 3.61 | – | – |
 | 16 | Me B | me | one dark horse to 3-0; one surprise 0-3; 3-0 favourite in Advance | 5/10 | 25.5% | 9.5% | 3.62 | – | – |
@@ -47,6 +47,27 @@ Results are not in yet.
 ### Cards
 
 #### Book favourites (common method)
+
+**Approach:** optimizer pick. **Overlap with the optimal card:** 10/10 identical.
+
+| Slot | Team | P(correct) | Result | Model P(that result) |
+|---|---|---|---|---|
+| 3-0 | Vitality | 36.9% | – | – |
+| 3-0 | Spirit | 32.8% | – | – |
+| 0-3 | Astralis | 27.1% | – | – |
+| 0-3 | 100 Thieves | 26.7% | – | – |
+| Advance | MOUZ | 55.9% | – | – |
+| Advance | FURIA | 53.1% | – | – |
+| Advance | Aurora | 45.8% | – | – |
+| Advance | Falcons | 51.7% | – | – |
+| Advance | FUT | 42.5% | – | – |
+| Advance | Natus Vincere | 48.3% | – | – |
+
+**Identical to the optimal card.**
+
+**Predicted:** P(≥5) 41.8% ± 0.16, P(≥6) 19.0%, E[correct] 4.21.
+
+#### Mine (submitted) (me)
 
 **Approach:** optimizer pick. **Overlap with the optimal card:** 10/10 identical.
 
@@ -309,30 +330,6 @@ Results are not in yet.
 3. 0-3: Ninjas in Pyjamas → Astralis: +1.1 points
 
 **Predicted:** P(≥5) 34.7% ± 0.15, P(≥6) 14.7%, E[correct] 3.98.
-
-#### Mine (submitted) (me)
-
-**Approach:** one surprise 0-3; contrarian advances. **Overlap with the optimal card:** 7/10 identical.
-
-| Slot | Team | P(correct) | Result | Model P(that result) |
-|---|---|---|---|---|
-| 3-0 | Vitality | 36.9% | – | – |
-| 3-0 | Spirit | 32.8% | – | – |
-| 0-3 | Nemiga | 19.3% | – | – |
-| 0-3 | 100 Thieves | 26.7% | – | – |
-| Advance | MOUZ | 55.9% | – | – |
-| Advance | FURIA | 53.1% | – | – |
-| Advance | BETBOOM | 37.3% | – | – |
-| Advance | Falcons | 51.7% | – | – |
-| Advance | FUT | 42.5% | – | – |
-| Advance | G2 | 24.5% | – | – |
-
-**Differences from the optimal card**, fixed one at a time. Each step makes the change that leaves the best card at that point; because picks interact, a later step can gain more than an earlier one. The gains add up to the full gap of +11.2 points of P(≥5):
-1. Advance: G2 → Natus Vincere: +6.5 points
-2. 0-3: Nemiga → Astralis: +2.4 points
-3. Advance: BETBOOM → Aurora: +2.3 points
-
-**Predicted:** P(≥5) 30.6% ± 0.15, P(≥6) 11.5%, E[correct] 3.81.
 
 #### Me A (me)
 
