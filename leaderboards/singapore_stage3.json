@@ -62,8 +62,8 @@
     "1-3": 0.06324,
     "0-3": 0.02408
    },
-   "actual_record": null,
-   "p_actual_record": null
+   "actual_record": "2-3",
+   "p_actual_record": 0.09697
   },
   {
    "team": "Vitality",
@@ -81,8 +81,8 @@
     "1-3": 0.03717,
     "0-3": 0.01179
    },
-   "actual_record": null,
-   "p_actual_record": null
+   "actual_record": "3-1",
+   "p_actual_record": 0.32691
   },
   {
    "team": "FURIA",
@@ -100,8 +100,8 @@
     "1-3": 0.05844,
     "0-3": 0.01962
    },
-   "actual_record": null,
-   "p_actual_record": null
+   "actual_record": "3-0",
+   "p_actual_record": 0.29341
   },
   {
    "team": "Aurora",
@@ -119,8 +119,8 @@
     "1-3": 0.15016,
     "0-3": 0.0614
    },
-   "actual_record": null,
-   "p_actual_record": null
+   "actual_record": "2-3",
+   "p_actual_record": 0.20756
   },
   {
    "team": "Spirit",
@@ -138,8 +138,8 @@
     "1-3": 0.04495,
     "0-3": 0.01467
    },
-   "actual_record": null,
-   "p_actual_record": null
+   "actual_record": "3-2",
+   "p_actual_record": 0.20526
   },
   {
    "team": "BETBOOM",
@@ -157,8 +157,8 @@
     "1-3": 0.20762,
     "0-3": 0.09416
    },
-   "actual_record": null,
-   "p_actual_record": null
+   "actual_record": "1-3",
+   "p_actual_record": 0.20762
   },
   {
    "team": "Falcons",
@@ -176,8 +176,8 @@
     "1-3": 0.11278,
     "0-3": 0.04171
    },
-   "actual_record": null,
-   "p_actual_record": null
+   "actual_record": "1-3",
+   "p_actual_record": 0.11278
   },
   {
    "team": "Legacy",
@@ -195,8 +195,8 @@
     "1-3": 0.28738,
     "0-3": 0.19654
    },
-   "actual_record": null,
-   "p_actual_record": null
+   "actual_record": "2-3",
+   "p_actual_record": 0.25084
   },
   {
    "team": "FUT",
@@ -214,8 +214,8 @@
     "1-3": 0.18492,
     "0-3": 0.10745
    },
-   "actual_record": null,
-   "p_actual_record": null
+   "actual_record": "3-0",
+   "p_actual_record": 0.07166
   },
   {
    "team": "G2",
@@ -233,8 +233,8 @@
     "1-3": 0.27657,
     "0-3": 0.21592
    },
-   "actual_record": null,
-   "p_actual_record": null
+   "actual_record": "3-1",
+   "p_actual_record": 0.09926
   },
   {
    "team": "Ninjas in Pyjamas",
@@ -252,8 +252,8 @@
     "1-3": 0.29258,
     "0-3": 0.24883
    },
-   "actual_record": null,
-   "p_actual_record": null
+   "actual_record": "3-2",
+   "p_actual_record": 0.12446
   },
   {
    "team": "1win",
@@ -271,8 +271,8 @@
     "1-3": 0.25867,
     "0-3": 0.16648
    },
-   "actual_record": null,
-   "p_actual_record": null
+   "actual_record": "3-1",
+   "p_actual_record": 0.11672
   },
   {
    "team": "Astralis",
@@ -290,8 +290,8 @@
     "1-3": 0.29826,
     "0-3": 0.27122
    },
-   "actual_record": null,
-   "p_actual_record": null
+   "actual_record": "0-3",
+   "p_actual_record": 0.27122
   },
   {
    "team": "Nemiga",
@@ -309,8 +309,8 @@
     "1-3": 0.28335,
     "0-3": 0.19276
    },
-   "actual_record": null,
-   "p_actual_record": null
+   "actual_record": "1-3",
+   "p_actual_record": 0.28335
   },
   {
    "team": "100 Thieves",
@@ -328,8 +328,8 @@
     "1-3": 0.29845,
     "0-3": 0.2666
    },
-   "actual_record": null,
-   "p_actual_record": null
+   "actual_record": "0-3",
+   "p_actual_record": 0.2666
   },
   {
    "team": "Natus Vincere",
@@ -347,8 +347,8 @@
     "1-3": 0.14546,
     "0-3": 0.06677
    },
-   "actual_record": null,
-   "p_actual_record": null
+   "actual_record": "3-2",
+   "p_actual_record": 0.25747
   }
  ],
  "cards": [
@@ -454,7 +454,119 @@
      "optimizer pick"
     ]
    },
-   "post": null
+   "post": {
+    "correct": 3,
+    "cleared": false,
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694,
+      "correct": false,
+      "p_actual": 0.6306
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766,
+      "correct": false,
+      "p_actual": 0.6723399999999999
+     },
+     {
+      "category": "0-3",
+      "team": "Astralis",
+      "p_correct": 0.27122,
+      "correct": true,
+      "p_actual": 0.27122
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666,
+      "correct": true,
+      "p_actual": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863,
+      "correct": false,
+      "p_actual": 0.44137000000000004
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067,
+      "correct": false,
+      "p_actual": 0.46933
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782,
+      "correct": false,
+      "p_actual": 0.54218
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171,
+      "correct": false,
+      "p_actual": 0.4829
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542,
+      "correct": false,
+      "p_actual": 0.57458
+     },
+     {
+      "category": "Advance",
+      "team": "Natus Vincere",
+      "p_correct": 0.48301,
+      "correct": true,
+      "p_actual": 0.48301
+     }
+    ],
+    "p_exact": 0.19801,
+    "p_at_least": 0.87462,
+    "p_cleared_outcome": 0.5817,
+    "swings": [
+     {
+      "round": 1,
+      "team1": "Vitality",
+      "team2": "G2",
+      "winner": "G2",
+      "p_clear_if_flipped": 0.69025,
+      "certain": false
+     },
+     {
+      "round": 2,
+      "team1": "FUT",
+      "team2": "G2",
+      "winner": "FUT",
+      "p_clear_if_flipped": 0.5115,
+      "certain": false
+     },
+     {
+      "round": 2,
+      "team1": "FURIA",
+      "team2": "Natus Vincere",
+      "winner": "FURIA",
+      "p_clear_if_flipped": 0.82,
+      "certain": false
+     },
+     {
+      "round": 3,
+      "team1": "FUT",
+      "team2": "Spirit",
+      "winner": "FUT",
+      "p_clear_if_flipped": 0.98125,
+      "certain": false
+     }
+    ]
+   }
   },
   {
    "name": "Seed chalk",
@@ -575,7 +687,86 @@
      "seed chalk"
     ]
    },
-   "post": null
+   "post": {
+    "correct": 2,
+    "cleared": false,
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "MOUZ",
+      "p_correct": 0.25708,
+      "correct": false,
+      "p_actual": 0.74292
+     },
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694,
+      "correct": false,
+      "p_actual": 0.6306
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666,
+      "correct": true,
+      "p_actual": 0.2666
+     },
+     {
+      "category": "0-3",
+      "team": "Natus Vincere",
+      "p_correct": 0.06677,
+      "correct": false,
+      "p_actual": 0.93323
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067,
+      "correct": false,
+      "p_actual": 0.46933
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782,
+      "correct": false,
+      "p_actual": 0.54218
+     },
+     {
+      "category": "Advance",
+      "team": "Spirit",
+      "p_correct": 0.53694,
+      "correct": true,
+      "p_actual": 0.53694
+     },
+     {
+      "category": "Advance",
+      "team": "BETBOOM",
+      "p_correct": 0.37339,
+      "correct": false,
+      "p_actual": 0.62661
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171,
+      "correct": false,
+      "p_actual": 0.4829
+     },
+     {
+      "category": "Advance",
+      "team": "Legacy",
+      "p_correct": 0.23709,
+      "correct": false,
+      "p_actual": 0.76291
+     }
+    ],
+    "p_exact": 0.1674,
+    "p_at_least": 0.94118,
+    "p_cleared_outcome": 0.74273,
+    "swings": []
+   }
   },
   {
    "name": "Optimizer #2",
@@ -684,7 +875,111 @@
      "one surprise 0-3"
     ]
    },
-   "post": null
+   "post": {
+    "correct": 2,
+    "cleared": false,
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694,
+      "correct": false,
+      "p_actual": 0.6306
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766,
+      "correct": false,
+      "p_actual": 0.6723399999999999
+     },
+     {
+      "category": "0-3",
+      "team": "Ninjas in Pyjamas",
+      "p_correct": 0.24883,
+      "correct": false,
+      "p_actual": 0.75117
+     },
+     {
+      "category": "0-3",
+      "team": "Astralis",
+      "p_correct": 0.27122,
+      "correct": true,
+      "p_actual": 0.27122
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863,
+      "correct": false,
+      "p_actual": 0.44137000000000004
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067,
+      "correct": false,
+      "p_actual": 0.46933
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782,
+      "correct": false,
+      "p_actual": 0.54218
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171,
+      "correct": false,
+      "p_actual": 0.4829
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542,
+      "correct": false,
+      "p_actual": 0.57458
+     },
+     {
+      "category": "Advance",
+      "team": "Natus Vincere",
+      "p_correct": 0.48301,
+      "correct": true,
+      "p_actual": 0.48301
+     }
+    ],
+    "p_exact": 0.10142,
+    "p_at_least": 0.97486,
+    "p_cleared_outcome": 0.58787,
+    "swings": [
+     {
+      "round": 1,
+      "team1": "Vitality",
+      "team2": "G2",
+      "winner": "G2",
+      "p_clear_if_flipped": 0.56275,
+      "certain": false
+     },
+     {
+      "round": 2,
+      "team1": "FURIA",
+      "team2": "Natus Vincere",
+      "winner": "FURIA",
+      "p_clear_if_flipped": 0.645,
+      "certain": false
+     },
+     {
+      "round": 3,
+      "team1": "FUT",
+      "team2": "Spirit",
+      "winner": "FUT",
+      "p_clear_if_flipped": 0.65225,
+      "certain": false
+     }
+    ]
+   }
   },
   {
    "name": "Optimizer #3",
@@ -793,7 +1088,111 @@
      "one surprise 0-3"
     ]
    },
-   "post": null
+   "post": {
+    "correct": 2,
+    "cleared": false,
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694,
+      "correct": false,
+      "p_actual": 0.6306
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766,
+      "correct": false,
+      "p_actual": 0.6723399999999999
+     },
+     {
+      "category": "0-3",
+      "team": "Ninjas in Pyjamas",
+      "p_correct": 0.24883,
+      "correct": false,
+      "p_actual": 0.75117
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666,
+      "correct": true,
+      "p_actual": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863,
+      "correct": false,
+      "p_actual": 0.44137000000000004
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067,
+      "correct": false,
+      "p_actual": 0.46933
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782,
+      "correct": false,
+      "p_actual": 0.54218
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171,
+      "correct": false,
+      "p_actual": 0.4829
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542,
+      "correct": false,
+      "p_actual": 0.57458
+     },
+     {
+      "category": "Advance",
+      "team": "Natus Vincere",
+      "p_correct": 0.48301,
+      "correct": true,
+      "p_actual": 0.48301
+     }
+    ],
+    "p_exact": 0.0967,
+    "p_at_least": 0.97477,
+    "p_cleared_outcome": 0.59231,
+    "swings": [
+     {
+      "round": 1,
+      "team1": "Vitality",
+      "team2": "G2",
+      "winner": "G2",
+      "p_clear_if_flipped": 0.65225,
+      "certain": false
+     },
+     {
+      "round": 2,
+      "team1": "FURIA",
+      "team2": "Natus Vincere",
+      "winner": "FURIA",
+      "p_clear_if_flipped": 0.645,
+      "certain": false
+     },
+     {
+      "round": 3,
+      "team1": "FUT",
+      "team2": "Spirit",
+      "winner": "FUT",
+      "p_clear_if_flipped": 0.65225,
+      "certain": false
+     }
+    ]
+   }
   },
   {
    "name": "Optimizer #4",
@@ -902,7 +1301,111 @@
      "one surprise 0-3"
     ]
    },
-   "post": null
+   "post": {
+    "correct": 2,
+    "cleared": false,
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694,
+      "correct": false,
+      "p_actual": 0.6306
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766,
+      "correct": false,
+      "p_actual": 0.6723399999999999
+     },
+     {
+      "category": "0-3",
+      "team": "G2",
+      "p_correct": 0.21592,
+      "correct": false,
+      "p_actual": 0.78408
+     },
+     {
+      "category": "0-3",
+      "team": "Astralis",
+      "p_correct": 0.27122,
+      "correct": true,
+      "p_actual": 0.27122
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863,
+      "correct": false,
+      "p_actual": 0.44137000000000004
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067,
+      "correct": false,
+      "p_actual": 0.46933
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782,
+      "correct": false,
+      "p_actual": 0.54218
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171,
+      "correct": false,
+      "p_actual": 0.4829
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542,
+      "correct": false,
+      "p_actual": 0.57458
+     },
+     {
+      "category": "Advance",
+      "team": "Natus Vincere",
+      "p_correct": 0.48301,
+      "correct": true,
+      "p_actual": 0.48301
+     }
+    ],
+    "p_exact": 0.10693,
+    "p_at_least": 0.97168,
+    "p_cleared_outcome": 0.59233,
+    "swings": [
+     {
+      "round": 1,
+      "team1": "Vitality",
+      "team2": "G2",
+      "winner": "G2",
+      "p_clear_if_flipped": 0.51675,
+      "certain": false
+     },
+     {
+      "round": 2,
+      "team1": "FURIA",
+      "team2": "Natus Vincere",
+      "winner": "FURIA",
+      "p_clear_if_flipped": 0.645,
+      "certain": false
+     },
+     {
+      "round": 3,
+      "team1": "FUT",
+      "team2": "Spirit",
+      "winner": "FUT",
+      "p_clear_if_flipped": 0.65225,
+      "certain": false
+     }
+    ]
+   }
   },
   {
    "name": "Optimizer #5",
@@ -1009,7 +1512,119 @@
     "label": "chalk",
     "label_parts": []
    },
-   "post": null
+   "post": {
+    "correct": 3,
+    "cleared": false,
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694,
+      "correct": false,
+      "p_actual": 0.6306
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766,
+      "correct": false,
+      "p_actual": 0.6723399999999999
+     },
+     {
+      "category": "0-3",
+      "team": "Astralis",
+      "p_correct": 0.27122,
+      "correct": true,
+      "p_actual": 0.27122
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666,
+      "correct": true,
+      "p_actual": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863,
+      "correct": false,
+      "p_actual": 0.44137000000000004
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067,
+      "correct": false,
+      "p_actual": 0.46933
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782,
+      "correct": false,
+      "p_actual": 0.54218
+     },
+     {
+      "category": "Advance",
+      "team": "BETBOOM",
+      "p_correct": 0.37339,
+      "correct": false,
+      "p_actual": 0.62661
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171,
+      "correct": false,
+      "p_actual": 0.4829
+     },
+     {
+      "category": "Advance",
+      "team": "Natus Vincere",
+      "p_correct": 0.48301,
+      "correct": true,
+      "p_actual": 0.48301
+     }
+    ],
+    "p_exact": 0.20279,
+    "p_at_least": 0.86833,
+    "p_cleared_outcome": 0.59482,
+    "swings": [
+     {
+      "round": 1,
+      "team1": "Vitality",
+      "team2": "G2",
+      "winner": "G2",
+      "p_clear_if_flipped": 0.605,
+      "certain": false
+     },
+     {
+      "round": 2,
+      "team1": "FURIA",
+      "team2": "Natus Vincere",
+      "winner": "FURIA",
+      "p_clear_if_flipped": 0.8035,
+      "certain": false
+     },
+     {
+      "round": 3,
+      "team1": "FUT",
+      "team2": "Spirit",
+      "winner": "FUT",
+      "p_clear_if_flipped": 0.81325,
+      "certain": false
+     },
+     {
+      "round": 3,
+      "team1": "FURIA",
+      "team2": "1win",
+      "winner": "FURIA",
+      "p_clear_if_flipped": 0.536,
+      "certain": false
+     }
+    ]
+   }
   },
   {
    "name": "Book favourites",
@@ -1113,7 +1728,119 @@
      "optimizer pick"
     ]
    },
-   "post": null
+   "post": {
+    "correct": 3,
+    "cleared": false,
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694,
+      "correct": false,
+      "p_actual": 0.6306
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766,
+      "correct": false,
+      "p_actual": 0.6723399999999999
+     },
+     {
+      "category": "0-3",
+      "team": "Astralis",
+      "p_correct": 0.27122,
+      "correct": true,
+      "p_actual": 0.27122
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666,
+      "correct": true,
+      "p_actual": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863,
+      "correct": false,
+      "p_actual": 0.44137000000000004
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067,
+      "correct": false,
+      "p_actual": 0.46933
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782,
+      "correct": false,
+      "p_actual": 0.54218
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171,
+      "correct": false,
+      "p_actual": 0.4829
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542,
+      "correct": false,
+      "p_actual": 0.57458
+     },
+     {
+      "category": "Advance",
+      "team": "Natus Vincere",
+      "p_correct": 0.48301,
+      "correct": true,
+      "p_actual": 0.48301
+     }
+    ],
+    "p_exact": 0.19801,
+    "p_at_least": 0.87462,
+    "p_cleared_outcome": 0.5817,
+    "swings": [
+     {
+      "round": 1,
+      "team1": "Vitality",
+      "team2": "G2",
+      "winner": "G2",
+      "p_clear_if_flipped": 0.69025,
+      "certain": false
+     },
+     {
+      "round": 2,
+      "team1": "FUT",
+      "team2": "G2",
+      "winner": "FUT",
+      "p_clear_if_flipped": 0.5115,
+      "certain": false
+     },
+     {
+      "round": 2,
+      "team1": "FURIA",
+      "team2": "Natus Vincere",
+      "winner": "FURIA",
+      "p_clear_if_flipped": 0.82,
+      "certain": false
+     },
+     {
+      "round": 3,
+      "team1": "FUT",
+      "team2": "Spirit",
+      "winner": "FUT",
+      "p_clear_if_flipped": 0.98125,
+      "certain": false
+     }
+    ]
+   }
   },
   {
    "name": "Me A",
@@ -1237,7 +1964,86 @@
      "3-0 favourite in Advance"
     ]
    },
-   "post": null
+   "post": {
+    "correct": 3,
+    "cleared": false,
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "MOUZ",
+      "p_correct": 0.25708,
+      "correct": false,
+      "p_actual": 0.74292
+     },
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694,
+      "correct": false,
+      "p_actual": 0.6306
+     },
+     {
+      "category": "0-3",
+      "team": "Nemiga",
+      "p_correct": 0.19276,
+      "correct": false,
+      "p_actual": 0.80724
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666,
+      "correct": true,
+      "p_actual": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067,
+      "correct": false,
+      "p_actual": 0.46933
+     },
+     {
+      "category": "Advance",
+      "team": "Spirit",
+      "p_correct": 0.53694,
+      "correct": true,
+      "p_actual": 0.53694
+     },
+     {
+      "category": "Advance",
+      "team": "BETBOOM",
+      "p_correct": 0.37339,
+      "correct": false,
+      "p_actual": 0.62661
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171,
+      "correct": false,
+      "p_actual": 0.4829
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542,
+      "correct": false,
+      "p_actual": 0.57458
+     },
+     {
+      "category": "Advance",
+      "team": "G2",
+      "p_correct": 0.24549,
+      "correct": true,
+      "p_actual": 0.24549
+     }
+    ],
+    "p_exact": 0.25892,
+    "p_at_least": 0.80393,
+    "p_cleared_outcome": 0.7218100000000001,
+    "swings": []
+   }
   },
   {
    "name": "Me B",
@@ -1360,7 +2166,86 @@
      "3-0 favourite in Advance"
     ]
    },
-   "post": null
+   "post": {
+    "correct": 3,
+    "cleared": false,
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "MOUZ",
+      "p_correct": 0.25708,
+      "correct": false,
+      "p_actual": 0.74292
+     },
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694,
+      "correct": false,
+      "p_actual": 0.6306
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666,
+      "correct": true,
+      "p_actual": 0.2666
+     },
+     {
+      "category": "0-3",
+      "team": "Natus Vincere",
+      "p_correct": 0.06677,
+      "correct": false,
+      "p_actual": 0.93323
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067,
+      "correct": false,
+      "p_actual": 0.46933
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782,
+      "correct": false,
+      "p_actual": 0.54218
+     },
+     {
+      "category": "Advance",
+      "team": "Spirit",
+      "p_correct": 0.53694,
+      "correct": true,
+      "p_actual": 0.53694
+     },
+     {
+      "category": "Advance",
+      "team": "BETBOOM",
+      "p_correct": 0.37339,
+      "correct": false,
+      "p_actual": 0.62661
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171,
+      "correct": false,
+      "p_actual": 0.4829
+     },
+     {
+      "category": "Advance",
+      "team": "G2",
+      "p_correct": 0.24549,
+      "correct": true,
+      "p_actual": 0.24549
+     }
+    ],
+    "p_exact": 0.26595,
+    "p_at_least": 0.78306,
+    "p_cleared_outcome": 0.7445200000000001,
+    "swings": []
+   }
   },
   {
    "name": "V1",
@@ -1470,7 +2355,119 @@
      "3-0 favourite in Advance"
     ]
    },
-   "post": null
+   "post": {
+    "correct": 4,
+    "cleared": false,
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "MOUZ",
+      "p_correct": 0.25708,
+      "correct": false,
+      "p_actual": 0.74292
+     },
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694,
+      "correct": false,
+      "p_actual": 0.6306
+     },
+     {
+      "category": "0-3",
+      "team": "Astralis",
+      "p_correct": 0.27122,
+      "correct": true,
+      "p_actual": 0.27122
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666,
+      "correct": true,
+      "p_actual": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067,
+      "correct": false,
+      "p_actual": 0.46933
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782,
+      "correct": false,
+      "p_actual": 0.54218
+     },
+     {
+      "category": "Advance",
+      "team": "Spirit",
+      "p_correct": 0.53694,
+      "correct": true,
+      "p_actual": 0.53694
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171,
+      "correct": false,
+      "p_actual": 0.4829
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542,
+      "correct": false,
+      "p_actual": 0.57458
+     },
+     {
+      "category": "Advance",
+      "team": "Natus Vincere",
+      "p_correct": 0.48301,
+      "correct": true,
+      "p_actual": 0.48301
+     }
+    ],
+    "p_exact": 0.27165,
+    "p_at_least": 0.65212,
+    "p_cleared_outcome": 0.61953,
+    "swings": [
+     {
+      "round": 1,
+      "team1": "Vitality",
+      "team2": "G2",
+      "winner": "G2",
+      "p_clear_if_flipped": 0.57525,
+      "certain": false
+     },
+     {
+      "round": 2,
+      "team1": "FUT",
+      "team2": "G2",
+      "winner": "FUT",
+      "p_clear_if_flipped": 0.58025,
+      "certain": false
+     },
+     {
+      "round": 2,
+      "team1": "FURIA",
+      "team2": "Natus Vincere",
+      "winner": "FURIA",
+      "p_clear_if_flipped": 0.517,
+      "certain": false
+     },
+     {
+      "round": 3,
+      "team1": "FURIA",
+      "team2": "1win",
+      "winner": "FURIA",
+      "p_clear_if_flipped": 0.6165,
+      "certain": false
+     }
+    ]
+   }
   },
   {
    "name": "V2",
@@ -1579,7 +2576,111 @@
      "one surprise 0-3"
     ]
    },
-   "post": null
+   "post": {
+    "correct": 2,
+    "cleared": false,
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694,
+      "correct": false,
+      "p_actual": 0.6306
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766,
+      "correct": false,
+      "p_actual": 0.6723399999999999
+     },
+     {
+      "category": "0-3",
+      "team": "Ninjas in Pyjamas",
+      "p_correct": 0.24883,
+      "correct": false,
+      "p_actual": 0.75117
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666,
+      "correct": true,
+      "p_actual": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863,
+      "correct": false,
+      "p_actual": 0.44137000000000004
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067,
+      "correct": false,
+      "p_actual": 0.46933
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782,
+      "correct": false,
+      "p_actual": 0.54218
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171,
+      "correct": false,
+      "p_actual": 0.4829
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542,
+      "correct": false,
+      "p_actual": 0.57458
+     },
+     {
+      "category": "Advance",
+      "team": "Natus Vincere",
+      "p_correct": 0.48301,
+      "correct": true,
+      "p_actual": 0.48301
+     }
+    ],
+    "p_exact": 0.0967,
+    "p_at_least": 0.97477,
+    "p_cleared_outcome": 0.59231,
+    "swings": [
+     {
+      "round": 1,
+      "team1": "Vitality",
+      "team2": "G2",
+      "winner": "G2",
+      "p_clear_if_flipped": 0.65225,
+      "certain": false
+     },
+     {
+      "round": 2,
+      "team1": "FURIA",
+      "team2": "Natus Vincere",
+      "winner": "FURIA",
+      "p_clear_if_flipped": 0.645,
+      "certain": false
+     },
+     {
+      "round": 3,
+      "team1": "FUT",
+      "team2": "Spirit",
+      "winner": "FUT",
+      "p_clear_if_flipped": 0.65225,
+      "certain": false
+     }
+    ]
+   }
   },
   {
    "name": "V3",
@@ -1686,7 +2787,111 @@
     "label": "chalk",
     "label_parts": []
    },
-   "post": null
+   "post": {
+    "correct": 2,
+    "cleared": false,
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694,
+      "correct": false,
+      "p_actual": 0.6306
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766,
+      "correct": false,
+      "p_actual": 0.6723399999999999
+     },
+     {
+      "category": "0-3",
+      "team": "Astralis",
+      "p_correct": 0.27122,
+      "correct": true,
+      "p_actual": 0.27122
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666,
+      "correct": true,
+      "p_actual": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863,
+      "correct": false,
+      "p_actual": 0.44137000000000004
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067,
+      "correct": false,
+      "p_actual": 0.46933
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782,
+      "correct": false,
+      "p_actual": 0.54218
+     },
+     {
+      "category": "Advance",
+      "team": "BETBOOM",
+      "p_correct": 0.37339,
+      "correct": false,
+      "p_actual": 0.62661
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171,
+      "correct": false,
+      "p_actual": 0.4829
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542,
+      "correct": false,
+      "p_actual": 0.57458
+     }
+    ],
+    "p_exact": 0.10931,
+    "p_at_least": 0.96784,
+    "p_cleared_outcome": 0.6099300000000001,
+    "swings": [
+     {
+      "round": 1,
+      "team1": "Vitality",
+      "team2": "G2",
+      "winner": "G2",
+      "p_clear_if_flipped": 0.566,
+      "certain": false
+     },
+     {
+      "round": 2,
+      "team1": "FURIA",
+      "team2": "Natus Vincere",
+      "winner": "FURIA",
+      "p_clear_if_flipped": 0.81225,
+      "certain": false
+     },
+     {
+      "round": 3,
+      "team1": "FUT",
+      "team2": "Spirit",
+      "winner": "FUT",
+      "p_clear_if_flipped": 0.8735,
+      "certain": false
+     }
+    ]
+   }
   },
   {
    "name": "V4",
@@ -1793,7 +2998,127 @@
     "label": "chalk",
     "label_parts": []
    },
-   "post": null
+   "post": {
+    "correct": 3,
+    "cleared": false,
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694,
+      "correct": false,
+      "p_actual": 0.6306
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766,
+      "correct": false,
+      "p_actual": 0.6723399999999999
+     },
+     {
+      "category": "0-3",
+      "team": "Astralis",
+      "p_correct": 0.27122,
+      "correct": true,
+      "p_actual": 0.27122
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666,
+      "correct": true,
+      "p_actual": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863,
+      "correct": false,
+      "p_actual": 0.44137000000000004
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067,
+      "correct": false,
+      "p_actual": 0.46933
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782,
+      "correct": false,
+      "p_actual": 0.54218
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171,
+      "correct": false,
+      "p_actual": 0.4829
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542,
+      "correct": false,
+      "p_actual": 0.57458
+     },
+     {
+      "category": "Advance",
+      "team": "G2",
+      "p_correct": 0.24549,
+      "correct": true,
+      "p_actual": 0.24549
+     }
+    ],
+    "p_exact": 0.22217,
+    "p_at_least": 0.84261,
+    "p_cleared_outcome": 0.64683,
+    "swings": [
+     {
+      "round": 1,
+      "team1": "Vitality",
+      "team2": "G2",
+      "winner": "G2",
+      "p_clear_if_flipped": 0.6035,
+      "certain": false
+     },
+     {
+      "round": 2,
+      "team1": "Spirit",
+      "team2": "Nemiga",
+      "winner": "Spirit",
+      "p_clear_if_flipped": 0.503,
+      "certain": false
+     },
+     {
+      "round": 2,
+      "team1": "FURIA",
+      "team2": "Natus Vincere",
+      "winner": "FURIA",
+      "p_clear_if_flipped": 0.882,
+      "certain": false
+     },
+     {
+      "round": 3,
+      "team1": "FUT",
+      "team2": "Spirit",
+      "winner": "FUT",
+      "p_clear_if_flipped": 1.0,
+      "certain": false
+     },
+     {
+      "round": 3,
+      "team1": "FURIA",
+      "team2": "1win",
+      "winner": "FURIA",
+      "p_clear_if_flipped": 0.6435,
+      "certain": false
+     }
+    ]
+   }
   },
   {
    "name": "V5",
@@ -1912,7 +3237,86 @@
      "3-0 favourite in Advance"
     ]
    },
-   "post": null
+   "post": {
+    "correct": 2,
+    "cleared": false,
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "MOUZ",
+      "p_correct": 0.25708,
+      "correct": false,
+      "p_actual": 0.74292
+     },
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694,
+      "correct": false,
+      "p_actual": 0.6306
+     },
+     {
+      "category": "0-3",
+      "team": "Ninjas in Pyjamas",
+      "p_correct": 0.24883,
+      "correct": false,
+      "p_actual": 0.75117
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666,
+      "correct": true,
+      "p_actual": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067,
+      "correct": false,
+      "p_actual": 0.46933
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782,
+      "correct": false,
+      "p_actual": 0.54218
+     },
+     {
+      "category": "Advance",
+      "team": "Spirit",
+      "p_correct": 0.53694,
+      "correct": true,
+      "p_actual": 0.53694
+     },
+     {
+      "category": "Advance",
+      "team": "BETBOOM",
+      "p_correct": 0.37339,
+      "correct": false,
+      "p_actual": 0.62661
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171,
+      "correct": false,
+      "p_actual": 0.4829
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542,
+      "correct": false,
+      "p_actual": 0.57458
+     }
+    ],
+    "p_exact": 0.1184,
+    "p_at_least": 0.96824,
+    "p_cleared_outcome": 0.65307,
+    "swings": []
+   }
   },
   {
    "name": "V6",
@@ -2021,7 +3425,111 @@
      "one surprise 0-3"
     ]
    },
-   "post": null
+   "post": {
+    "correct": 2,
+    "cleared": false,
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694,
+      "correct": false,
+      "p_actual": 0.6306
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766,
+      "correct": false,
+      "p_actual": 0.6723399999999999
+     },
+     {
+      "category": "0-3",
+      "team": "Nemiga",
+      "p_correct": 0.19276,
+      "correct": false,
+      "p_actual": 0.80724
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666,
+      "correct": true,
+      "p_actual": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863,
+      "correct": false,
+      "p_actual": 0.44137000000000004
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067,
+      "correct": false,
+      "p_actual": 0.46933
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782,
+      "correct": false,
+      "p_actual": 0.54218
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171,
+      "correct": false,
+      "p_actual": 0.4829
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542,
+      "correct": false,
+      "p_actual": 0.57458
+     },
+     {
+      "category": "Advance",
+      "team": "Natus Vincere",
+      "p_correct": 0.48301,
+      "correct": true,
+      "p_actual": 0.48301
+     }
+    ],
+    "p_exact": 0.10358,
+    "p_at_least": 0.97219,
+    "p_cleared_outcome": 0.60746,
+    "swings": [
+     {
+      "round": 1,
+      "team1": "Vitality",
+      "team2": "G2",
+      "winner": "G2",
+      "p_clear_if_flipped": 0.5945,
+      "certain": false
+     },
+     {
+      "round": 2,
+      "team1": "FURIA",
+      "team2": "Natus Vincere",
+      "winner": "FURIA",
+      "p_clear_if_flipped": 0.645,
+      "certain": false
+     },
+     {
+      "round": 3,
+      "team1": "FUT",
+      "team2": "Spirit",
+      "winner": "FUT",
+      "p_clear_if_flipped": 0.65225,
+      "certain": false
+     }
+    ]
+   }
   },
   {
    "name": "Mine (submitted)",
@@ -2125,8 +3633,125 @@
      "optimizer pick"
     ]
    },
-   "post": null
+   "post": {
+    "correct": 3,
+    "cleared": false,
+    "picks": [
+     {
+      "category": "3-0",
+      "team": "Vitality",
+      "p_correct": 0.3694,
+      "correct": false,
+      "p_actual": 0.6306
+     },
+     {
+      "category": "3-0",
+      "team": "Spirit",
+      "p_correct": 0.32766,
+      "correct": false,
+      "p_actual": 0.6723399999999999
+     },
+     {
+      "category": "0-3",
+      "team": "Astralis",
+      "p_correct": 0.27122,
+      "correct": true,
+      "p_actual": 0.27122
+     },
+     {
+      "category": "0-3",
+      "team": "100 Thieves",
+      "p_correct": 0.2666,
+      "correct": true,
+      "p_actual": 0.2666
+     },
+     {
+      "category": "Advance",
+      "team": "MOUZ",
+      "p_correct": 0.55863,
+      "correct": false,
+      "p_actual": 0.44137000000000004
+     },
+     {
+      "category": "Advance",
+      "team": "FURIA",
+      "p_correct": 0.53067,
+      "correct": false,
+      "p_actual": 0.46933
+     },
+     {
+      "category": "Advance",
+      "team": "Aurora",
+      "p_correct": 0.45782,
+      "correct": false,
+      "p_actual": 0.54218
+     },
+     {
+      "category": "Advance",
+      "team": "Falcons",
+      "p_correct": 0.5171,
+      "correct": false,
+      "p_actual": 0.4829
+     },
+     {
+      "category": "Advance",
+      "team": "FUT",
+      "p_correct": 0.42542,
+      "correct": false,
+      "p_actual": 0.57458
+     },
+     {
+      "category": "Advance",
+      "team": "Natus Vincere",
+      "p_correct": 0.48301,
+      "correct": true,
+      "p_actual": 0.48301
+     }
+    ],
+    "p_exact": 0.19801,
+    "p_at_least": 0.87462,
+    "p_cleared_outcome": 0.5817,
+    "swings": [
+     {
+      "round": 1,
+      "team1": "Vitality",
+      "team2": "G2",
+      "winner": "G2",
+      "p_clear_if_flipped": 0.69025,
+      "certain": false
+     },
+     {
+      "round": 2,
+      "team1": "FUT",
+      "team2": "G2",
+      "winner": "FUT",
+      "p_clear_if_flipped": 0.5115,
+      "certain": false
+     },
+     {
+      "round": 2,
+      "team1": "FURIA",
+      "team2": "Natus Vincere",
+      "winner": "FURIA",
+      "p_clear_if_flipped": 0.82,
+      "certain": false
+     },
+     {
+      "round": 3,
+      "team1": "FUT",
+      "team2": "Spirit",
+      "winner": "FUT",
+      "p_clear_if_flipped": 0.98125,
+      "certain": false
+     }
+    ]
+   }
   }
  ],
- "results": null
+ "results": {
+  "source": "https://liquipedia.net/counterstrike/PGL/2026/Singapore/Stage_3",
+  "added_at": "2026-12-07T21:46:55+00:00",
+  "swing_sims": 4000,
+  "swing_seed": 2
+ }
 }
