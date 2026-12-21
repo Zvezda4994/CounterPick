@@ -481,7 +481,7 @@ def leaderboard_table(board: dict[str, Any]) -> list[str]:
     for rank, card in enumerate(_ranked_cards(board), start=1):
         pre, post = card["pre"], card["post"]
         correct = str(post["correct"]) if post else DASH
-        cleared = ("✓" if post["cleared"] else "✗") if post else DASH
+        cleared = ("yes" if post["cleared"] else "no") if post else DASH
         lines.append(
             f"| {rank} | {_card_cell(card)} | {card['source']} | {_cell(pre['label'])} | "
             f"{pre['overlap']['identical']}/{N_PICKS} | {_pct(pre['p5'])} | {_pct(pre['p6'])} | "
@@ -573,7 +573,7 @@ def card_section(card: dict[str, Any], records: dict[str, str | None]) -> list[s
         if outcome is None:
             result, p_actual = DASH, DASH
         else:
-            mark = "✓" if outcome["correct"] else "✗"
+            mark = "yes" if outcome["correct"] else "no"
             result, p_actual = f"{records[pick['team']]} {mark}", _pct(outcome["p_actual"])
         lines.append(
             f"| {pick['category']} | {_cell(pick['team'])} | {_pct(pick['p_correct'])} | "

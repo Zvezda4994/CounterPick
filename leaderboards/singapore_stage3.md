@@ -6,22 +6,22 @@ Results from https://liquipedia.net/counterstrike/PGL/2026/Singapore/Stage_3 (ad
 
 | # | Card | Source | Approach | Overlap | P(≥5) | P(≥6) | E[correct] | Correct | Cleared |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Book favourites | common method | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | 3 | ✗ |
-| 2 | Mine (submitted) | me | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | 3 | ✗ |
-| 3 | Optimizer #1 | optimizer | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | 3 | ✗ |
-| 4 | Optimizer #2 | optimizer | one surprise 0-3 | 9/10 | 41.2% | 18.5% | 4.19 | 2 | ✗ |
-| 5 | Optimizer #3 | optimizer | one surprise 0-3 | 9/10 | 40.8% | 18.0% | 4.19 | 2 | ✗ |
-| 6 | V2 | me-variant | one surprise 0-3 | 9/10 | 40.8% | 18.0% | 4.19 | 2 | ✗ |
-| 7 | Optimizer #4 | optimizer | one surprise 0-3 | 9/10 | 40.8% | 18.2% | 4.16 | 2 | ✗ |
-| 8 | Optimizer #5 | optimizer | chalk | 9/10 | 40.5% | 17.8% | 4.16 | 3 | ✗ |
-| 9 | V6 | me-variant | one surprise 0-3 | 9/10 | 39.3% | 17.1% | 4.13 | 2 | ✗ |
-| 10 | V3 | me-variant | chalk | 9/10 | 39.0% | 17.0% | 4.10 | 2 | ✗ |
-| 11 | V1 | me-variant | one dark horse to 3-0; 3-0 favourite in Advance | 8/10 | 38.0% | 16.7% | 4.12 | 4 | ✗ |
-| 12 | V4 | me-variant | chalk | 9/10 | 35.3% | 14.6% | 3.97 | 3 | ✗ |
-| 13 | V5 | me-variant | one dark horse to 3-0; one surprise 0-3; 3-0 favourite in Advance | 6/10 | 34.7% | 14.7% | 3.98 | 2 | ✗ |
-| 14 | Me A | me | one dark horse to 3-0; one surprise 0-3; contrarian advances; 3-0 favourite in Advance | 5/10 | 27.8% | 10.6% | 3.71 | 3 | ✗ |
-| 15 | Seed chalk | seed chalk | seed chalk | 5/10 | 25.7% | 9.9% | 3.61 | 2 | ✗ |
-| 16 | Me B | me | one dark horse to 3-0; one surprise 0-3; 3-0 favourite in Advance | 5/10 | 25.5% | 9.5% | 3.62 | 3 | ✗ |
+| 1 | Book favourites | common method | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | 3 | no |
+| 2 | Mine (submitted) | me | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | 3 | no |
+| 3 | Optimizer #1 | optimizer | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | 3 | no |
+| 4 | Optimizer #2 | optimizer | one surprise 0-3 | 9/10 | 41.2% | 18.5% | 4.19 | 2 | no |
+| 5 | Optimizer #3 | optimizer | one surprise 0-3 | 9/10 | 40.8% | 18.0% | 4.19 | 2 | no |
+| 6 | V2 | me-variant | one surprise 0-3 | 9/10 | 40.8% | 18.0% | 4.19 | 2 | no |
+| 7 | Optimizer #4 | optimizer | one surprise 0-3 | 9/10 | 40.8% | 18.2% | 4.16 | 2 | no |
+| 8 | Optimizer #5 | optimizer | chalk | 9/10 | 40.5% | 17.8% | 4.16 | 3 | no |
+| 9 | V6 | me-variant | one surprise 0-3 | 9/10 | 39.3% | 17.1% | 4.13 | 2 | no |
+| 10 | V3 | me-variant | chalk | 9/10 | 39.0% | 17.0% | 4.10 | 2 | no |
+| 11 | V1 | me-variant | one dark horse to 3-0; 3-0 favourite in Advance | 8/10 | 38.0% | 16.7% | 4.12 | 4 | no |
+| 12 | V4 | me-variant | chalk | 9/10 | 35.3% | 14.6% | 3.97 | 3 | no |
+| 13 | V5 | me-variant | one dark horse to 3-0; one surprise 0-3; 3-0 favourite in Advance | 6/10 | 34.7% | 14.7% | 3.98 | 2 | no |
+| 14 | Me A | me | one dark horse to 3-0; one surprise 0-3; contrarian advances; 3-0 favourite in Advance | 5/10 | 27.8% | 10.6% | 3.71 | 3 | no |
+| 15 | Seed chalk | seed chalk | seed chalk | 5/10 | 25.7% | 9.9% | 3.61 | 2 | no |
+| 16 | Me B | me | one dark horse to 3-0; one surprise 0-3; 3-0 favourite in Advance | 5/10 | 25.5% | 9.5% | 3.62 | 3 | no |
 
 Cards that cleared: 0, average P(≥5) n/a. Cards that didn't: 16, average P(≥5) 37.2%.
 
@@ -56,16 +56,16 @@ Expected clears (sum of P(≥5)): 5.9; actual clears: 0. Brier score of P(≥5):
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | Vitality | 36.9% | 3-1 ✗ | 63.1% |
-| 3-0 | Spirit | 32.8% | 3-2 ✗ | 67.2% |
-| 0-3 | Astralis | 27.1% | 0-3 ✓ | 27.1% |
-| 0-3 | 100 Thieves | 26.7% | 0-3 ✓ | 26.7% |
-| Advance | MOUZ | 55.9% | 2-3 ✗ | 44.1% |
-| Advance | FURIA | 53.1% | 3-0 ✗ | 46.9% |
-| Advance | Aurora | 45.8% | 2-3 ✗ | 54.2% |
-| Advance | Falcons | 51.7% | 1-3 ✗ | 48.3% |
-| Advance | FUT | 42.5% | 3-0 ✗ | 57.5% |
-| Advance | Natus Vincere | 48.3% | 3-2 ✓ | 48.3% |
+| 3-0 | Vitality | 36.9% | 3-1 no | 63.1% |
+| 3-0 | Spirit | 32.8% | 3-2 no | 67.2% |
+| 0-3 | Astralis | 27.1% | 0-3 yes | 27.1% |
+| 0-3 | 100 Thieves | 26.7% | 0-3 yes | 26.7% |
+| Advance | MOUZ | 55.9% | 2-3 no | 44.1% |
+| Advance | FURIA | 53.1% | 3-0 no | 46.9% |
+| Advance | Aurora | 45.8% | 2-3 no | 54.2% |
+| Advance | Falcons | 51.7% | 1-3 no | 48.3% |
+| Advance | FUT | 42.5% | 3-0 no | 57.5% |
+| Advance | Natus Vincere | 48.3% | 3-2 yes | 48.3% |
 
 **Identical to the optimal card.**
 
@@ -83,16 +83,16 @@ Expected clears (sum of P(≥5)): 5.9; actual clears: 0. Brier score of P(≥5):
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | Vitality | 36.9% | 3-1 ✗ | 63.1% |
-| 3-0 | Spirit | 32.8% | 3-2 ✗ | 67.2% |
-| 0-3 | Astralis | 27.1% | 0-3 ✓ | 27.1% |
-| 0-3 | 100 Thieves | 26.7% | 0-3 ✓ | 26.7% |
-| Advance | MOUZ | 55.9% | 2-3 ✗ | 44.1% |
-| Advance | FURIA | 53.1% | 3-0 ✗ | 46.9% |
-| Advance | Aurora | 45.8% | 2-3 ✗ | 54.2% |
-| Advance | Falcons | 51.7% | 1-3 ✗ | 48.3% |
-| Advance | FUT | 42.5% | 3-0 ✗ | 57.5% |
-| Advance | Natus Vincere | 48.3% | 3-2 ✓ | 48.3% |
+| 3-0 | Vitality | 36.9% | 3-1 no | 63.1% |
+| 3-0 | Spirit | 32.8% | 3-2 no | 67.2% |
+| 0-3 | Astralis | 27.1% | 0-3 yes | 27.1% |
+| 0-3 | 100 Thieves | 26.7% | 0-3 yes | 26.7% |
+| Advance | MOUZ | 55.9% | 2-3 no | 44.1% |
+| Advance | FURIA | 53.1% | 3-0 no | 46.9% |
+| Advance | Aurora | 45.8% | 2-3 no | 54.2% |
+| Advance | Falcons | 51.7% | 1-3 no | 48.3% |
+| Advance | FUT | 42.5% | 3-0 no | 57.5% |
+| Advance | Natus Vincere | 48.3% | 3-2 yes | 48.3% |
 
 **Identical to the optimal card.**
 
@@ -110,16 +110,16 @@ Expected clears (sum of P(≥5)): 5.9; actual clears: 0. Brier score of P(≥5):
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | Vitality | 36.9% | 3-1 ✗ | 63.1% |
-| 3-0 | Spirit | 32.8% | 3-2 ✗ | 67.2% |
-| 0-3 | Astralis | 27.1% | 0-3 ✓ | 27.1% |
-| 0-3 | 100 Thieves | 26.7% | 0-3 ✓ | 26.7% |
-| Advance | MOUZ | 55.9% | 2-3 ✗ | 44.1% |
-| Advance | FURIA | 53.1% | 3-0 ✗ | 46.9% |
-| Advance | Aurora | 45.8% | 2-3 ✗ | 54.2% |
-| Advance | Falcons | 51.7% | 1-3 ✗ | 48.3% |
-| Advance | FUT | 42.5% | 3-0 ✗ | 57.5% |
-| Advance | Natus Vincere | 48.3% | 3-2 ✓ | 48.3% |
+| 3-0 | Vitality | 36.9% | 3-1 no | 63.1% |
+| 3-0 | Spirit | 32.8% | 3-2 no | 67.2% |
+| 0-3 | Astralis | 27.1% | 0-3 yes | 27.1% |
+| 0-3 | 100 Thieves | 26.7% | 0-3 yes | 26.7% |
+| Advance | MOUZ | 55.9% | 2-3 no | 44.1% |
+| Advance | FURIA | 53.1% | 3-0 no | 46.9% |
+| Advance | Aurora | 45.8% | 2-3 no | 54.2% |
+| Advance | Falcons | 51.7% | 1-3 no | 48.3% |
+| Advance | FUT | 42.5% | 3-0 no | 57.5% |
+| Advance | Natus Vincere | 48.3% | 3-2 yes | 48.3% |
 
 **Identical to the optimal card.**
 
@@ -137,16 +137,16 @@ Expected clears (sum of P(≥5)): 5.9; actual clears: 0. Brier score of P(≥5):
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | Vitality | 36.9% | 3-1 ✗ | 63.1% |
-| 3-0 | Spirit | 32.8% | 3-2 ✗ | 67.2% |
-| 0-3 | Ninjas in Pyjamas | 24.9% | 3-2 ✗ | 75.1% |
-| 0-3 | Astralis | 27.1% | 0-3 ✓ | 27.1% |
-| Advance | MOUZ | 55.9% | 2-3 ✗ | 44.1% |
-| Advance | FURIA | 53.1% | 3-0 ✗ | 46.9% |
-| Advance | Aurora | 45.8% | 2-3 ✗ | 54.2% |
-| Advance | Falcons | 51.7% | 1-3 ✗ | 48.3% |
-| Advance | FUT | 42.5% | 3-0 ✗ | 57.5% |
-| Advance | Natus Vincere | 48.3% | 3-2 ✓ | 48.3% |
+| 3-0 | Vitality | 36.9% | 3-1 no | 63.1% |
+| 3-0 | Spirit | 32.8% | 3-2 no | 67.2% |
+| 0-3 | Ninjas in Pyjamas | 24.9% | 3-2 no | 75.1% |
+| 0-3 | Astralis | 27.1% | 0-3 yes | 27.1% |
+| Advance | MOUZ | 55.9% | 2-3 no | 44.1% |
+| Advance | FURIA | 53.1% | 3-0 no | 46.9% |
+| Advance | Aurora | 45.8% | 2-3 no | 54.2% |
+| Advance | Falcons | 51.7% | 1-3 no | 48.3% |
+| Advance | FUT | 42.5% | 3-0 no | 57.5% |
+| Advance | Natus Vincere | 48.3% | 3-2 yes | 48.3% |
 
 **Differences from the optimal card**, fixed one at a time. Each step makes the change that leaves the best card at that point; because picks interact, a later step can gain more than an earlier one. The gains add up to the full gap of +0.6 points of P(≥5):
 1. 0-3: Ninjas in Pyjamas → 100 Thieves: +0.6 points
@@ -164,16 +164,16 @@ Expected clears (sum of P(≥5)): 5.9; actual clears: 0. Brier score of P(≥5):
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | Vitality | 36.9% | 3-1 ✗ | 63.1% |
-| 3-0 | Spirit | 32.8% | 3-2 ✗ | 67.2% |
-| 0-3 | Ninjas in Pyjamas | 24.9% | 3-2 ✗ | 75.1% |
-| 0-3 | 100 Thieves | 26.7% | 0-3 ✓ | 26.7% |
-| Advance | MOUZ | 55.9% | 2-3 ✗ | 44.1% |
-| Advance | FURIA | 53.1% | 3-0 ✗ | 46.9% |
-| Advance | Aurora | 45.8% | 2-3 ✗ | 54.2% |
-| Advance | Falcons | 51.7% | 1-3 ✗ | 48.3% |
-| Advance | FUT | 42.5% | 3-0 ✗ | 57.5% |
-| Advance | Natus Vincere | 48.3% | 3-2 ✓ | 48.3% |
+| 3-0 | Vitality | 36.9% | 3-1 no | 63.1% |
+| 3-0 | Spirit | 32.8% | 3-2 no | 67.2% |
+| 0-3 | Ninjas in Pyjamas | 24.9% | 3-2 no | 75.1% |
+| 0-3 | 100 Thieves | 26.7% | 0-3 yes | 26.7% |
+| Advance | MOUZ | 55.9% | 2-3 no | 44.1% |
+| Advance | FURIA | 53.1% | 3-0 no | 46.9% |
+| Advance | Aurora | 45.8% | 2-3 no | 54.2% |
+| Advance | Falcons | 51.7% | 1-3 no | 48.3% |
+| Advance | FUT | 42.5% | 3-0 no | 57.5% |
+| Advance | Natus Vincere | 48.3% | 3-2 yes | 48.3% |
 
 **Differences from the optimal card**, fixed one at a time. Each step makes the change that leaves the best card at that point; because picks interact, a later step can gain more than an earlier one. The gains add up to the full gap of +1.1 points of P(≥5):
 1. 0-3: Ninjas in Pyjamas → Astralis: +1.1 points
@@ -191,16 +191,16 @@ Expected clears (sum of P(≥5)): 5.9; actual clears: 0. Brier score of P(≥5):
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | Vitality | 36.9% | 3-1 ✗ | 63.1% |
-| 3-0 | Spirit | 32.8% | 3-2 ✗ | 67.2% |
-| 0-3 | Ninjas in Pyjamas | 24.9% | 3-2 ✗ | 75.1% |
-| 0-3 | 100 Thieves | 26.7% | 0-3 ✓ | 26.7% |
-| Advance | MOUZ | 55.9% | 2-3 ✗ | 44.1% |
-| Advance | FURIA | 53.1% | 3-0 ✗ | 46.9% |
-| Advance | Aurora | 45.8% | 2-3 ✗ | 54.2% |
-| Advance | Falcons | 51.7% | 1-3 ✗ | 48.3% |
-| Advance | FUT | 42.5% | 3-0 ✗ | 57.5% |
-| Advance | Natus Vincere | 48.3% | 3-2 ✓ | 48.3% |
+| 3-0 | Vitality | 36.9% | 3-1 no | 63.1% |
+| 3-0 | Spirit | 32.8% | 3-2 no | 67.2% |
+| 0-3 | Ninjas in Pyjamas | 24.9% | 3-2 no | 75.1% |
+| 0-3 | 100 Thieves | 26.7% | 0-3 yes | 26.7% |
+| Advance | MOUZ | 55.9% | 2-3 no | 44.1% |
+| Advance | FURIA | 53.1% | 3-0 no | 46.9% |
+| Advance | Aurora | 45.8% | 2-3 no | 54.2% |
+| Advance | Falcons | 51.7% | 1-3 no | 48.3% |
+| Advance | FUT | 42.5% | 3-0 no | 57.5% |
+| Advance | Natus Vincere | 48.3% | 3-2 yes | 48.3% |
 
 **Differences from the optimal card**, fixed one at a time. Each step makes the change that leaves the best card at that point; because picks interact, a later step can gain more than an earlier one. The gains add up to the full gap of +1.1 points of P(≥5):
 1. 0-3: Ninjas in Pyjamas → Astralis: +1.1 points
@@ -218,16 +218,16 @@ Expected clears (sum of P(≥5)): 5.9; actual clears: 0. Brier score of P(≥5):
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | Vitality | 36.9% | 3-1 ✗ | 63.1% |
-| 3-0 | Spirit | 32.8% | 3-2 ✗ | 67.2% |
-| 0-3 | G2 | 21.6% | 3-1 ✗ | 78.4% |
-| 0-3 | Astralis | 27.1% | 0-3 ✓ | 27.1% |
-| Advance | MOUZ | 55.9% | 2-3 ✗ | 44.1% |
-| Advance | FURIA | 53.1% | 3-0 ✗ | 46.9% |
-| Advance | Aurora | 45.8% | 2-3 ✗ | 54.2% |
-| Advance | Falcons | 51.7% | 1-3 ✗ | 48.3% |
-| Advance | FUT | 42.5% | 3-0 ✗ | 57.5% |
-| Advance | Natus Vincere | 48.3% | 3-2 ✓ | 48.3% |
+| 3-0 | Vitality | 36.9% | 3-1 no | 63.1% |
+| 3-0 | Spirit | 32.8% | 3-2 no | 67.2% |
+| 0-3 | G2 | 21.6% | 3-1 no | 78.4% |
+| 0-3 | Astralis | 27.1% | 0-3 yes | 27.1% |
+| Advance | MOUZ | 55.9% | 2-3 no | 44.1% |
+| Advance | FURIA | 53.1% | 3-0 no | 46.9% |
+| Advance | Aurora | 45.8% | 2-3 no | 54.2% |
+| Advance | Falcons | 51.7% | 1-3 no | 48.3% |
+| Advance | FUT | 42.5% | 3-0 no | 57.5% |
+| Advance | Natus Vincere | 48.3% | 3-2 yes | 48.3% |
 
 **Differences from the optimal card**, fixed one at a time. Each step makes the change that leaves the best card at that point; because picks interact, a later step can gain more than an earlier one. The gains add up to the full gap of +1.1 points of P(≥5):
 1. 0-3: G2 → 100 Thieves: +1.1 points
@@ -245,16 +245,16 @@ Expected clears (sum of P(≥5)): 5.9; actual clears: 0. Brier score of P(≥5):
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | Vitality | 36.9% | 3-1 ✗ | 63.1% |
-| 3-0 | Spirit | 32.8% | 3-2 ✗ | 67.2% |
-| 0-3 | Astralis | 27.1% | 0-3 ✓ | 27.1% |
-| 0-3 | 100 Thieves | 26.7% | 0-3 ✓ | 26.7% |
-| Advance | MOUZ | 55.9% | 2-3 ✗ | 44.1% |
-| Advance | FURIA | 53.1% | 3-0 ✗ | 46.9% |
-| Advance | Aurora | 45.8% | 2-3 ✗ | 54.2% |
-| Advance | BETBOOM | 37.3% | 1-3 ✗ | 62.7% |
-| Advance | Falcons | 51.7% | 1-3 ✗ | 48.3% |
-| Advance | Natus Vincere | 48.3% | 3-2 ✓ | 48.3% |
+| 3-0 | Vitality | 36.9% | 3-1 no | 63.1% |
+| 3-0 | Spirit | 32.8% | 3-2 no | 67.2% |
+| 0-3 | Astralis | 27.1% | 0-3 yes | 27.1% |
+| 0-3 | 100 Thieves | 26.7% | 0-3 yes | 26.7% |
+| Advance | MOUZ | 55.9% | 2-3 no | 44.1% |
+| Advance | FURIA | 53.1% | 3-0 no | 46.9% |
+| Advance | Aurora | 45.8% | 2-3 no | 54.2% |
+| Advance | BETBOOM | 37.3% | 1-3 no | 62.7% |
+| Advance | Falcons | 51.7% | 1-3 no | 48.3% |
+| Advance | Natus Vincere | 48.3% | 3-2 yes | 48.3% |
 
 **Differences from the optimal card**, fixed one at a time. Each step makes the change that leaves the best card at that point; because picks interact, a later step can gain more than an earlier one. The gains add up to the full gap of +1.3 points of P(≥5):
 1. Advance: BETBOOM → FUT: +1.3 points
@@ -273,16 +273,16 @@ Expected clears (sum of P(≥5)): 5.9; actual clears: 0. Brier score of P(≥5):
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | Vitality | 36.9% | 3-1 ✗ | 63.1% |
-| 3-0 | Spirit | 32.8% | 3-2 ✗ | 67.2% |
-| 0-3 | Nemiga | 19.3% | 1-3 ✗ | 80.7% |
-| 0-3 | 100 Thieves | 26.7% | 0-3 ✓ | 26.7% |
-| Advance | MOUZ | 55.9% | 2-3 ✗ | 44.1% |
-| Advance | FURIA | 53.1% | 3-0 ✗ | 46.9% |
-| Advance | Aurora | 45.8% | 2-3 ✗ | 54.2% |
-| Advance | Falcons | 51.7% | 1-3 ✗ | 48.3% |
-| Advance | FUT | 42.5% | 3-0 ✗ | 57.5% |
-| Advance | Natus Vincere | 48.3% | 3-2 ✓ | 48.3% |
+| 3-0 | Vitality | 36.9% | 3-1 no | 63.1% |
+| 3-0 | Spirit | 32.8% | 3-2 no | 67.2% |
+| 0-3 | Nemiga | 19.3% | 1-3 no | 80.7% |
+| 0-3 | 100 Thieves | 26.7% | 0-3 yes | 26.7% |
+| Advance | MOUZ | 55.9% | 2-3 no | 44.1% |
+| Advance | FURIA | 53.1% | 3-0 no | 46.9% |
+| Advance | Aurora | 45.8% | 2-3 no | 54.2% |
+| Advance | Falcons | 51.7% | 1-3 no | 48.3% |
+| Advance | FUT | 42.5% | 3-0 no | 57.5% |
+| Advance | Natus Vincere | 48.3% | 3-2 yes | 48.3% |
 
 **Differences from the optimal card**, fixed one at a time. Each step makes the change that leaves the best card at that point; because picks interact, a later step can gain more than an earlier one. The gains add up to the full gap of +2.6 points of P(≥5):
 1. 0-3: Nemiga → Astralis: +2.6 points
@@ -300,16 +300,16 @@ Expected clears (sum of P(≥5)): 5.9; actual clears: 0. Brier score of P(≥5):
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | Vitality | 36.9% | 3-1 ✗ | 63.1% |
-| 3-0 | Spirit | 32.8% | 3-2 ✗ | 67.2% |
-| 0-3 | Astralis | 27.1% | 0-3 ✓ | 27.1% |
-| 0-3 | 100 Thieves | 26.7% | 0-3 ✓ | 26.7% |
-| Advance | MOUZ | 55.9% | 2-3 ✗ | 44.1% |
-| Advance | FURIA | 53.1% | 3-0 ✗ | 46.9% |
-| Advance | Aurora | 45.8% | 2-3 ✗ | 54.2% |
-| Advance | BETBOOM | 37.3% | 1-3 ✗ | 62.7% |
-| Advance | Falcons | 51.7% | 1-3 ✗ | 48.3% |
-| Advance | FUT | 42.5% | 3-0 ✗ | 57.5% |
+| 3-0 | Vitality | 36.9% | 3-1 no | 63.1% |
+| 3-0 | Spirit | 32.8% | 3-2 no | 67.2% |
+| 0-3 | Astralis | 27.1% | 0-3 yes | 27.1% |
+| 0-3 | 100 Thieves | 26.7% | 0-3 yes | 26.7% |
+| Advance | MOUZ | 55.9% | 2-3 no | 44.1% |
+| Advance | FURIA | 53.1% | 3-0 no | 46.9% |
+| Advance | Aurora | 45.8% | 2-3 no | 54.2% |
+| Advance | BETBOOM | 37.3% | 1-3 no | 62.7% |
+| Advance | Falcons | 51.7% | 1-3 no | 48.3% |
+| Advance | FUT | 42.5% | 3-0 no | 57.5% |
 
 **Differences from the optimal card**, fixed one at a time. Each step makes the change that leaves the best card at that point; because picks interact, a later step can gain more than an earlier one. The gains add up to the full gap of +2.8 points of P(≥5):
 1. Advance: BETBOOM → Natus Vincere: +2.8 points
@@ -327,16 +327,16 @@ Expected clears (sum of P(≥5)): 5.9; actual clears: 0. Brier score of P(≥5):
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | MOUZ | 25.7% | 2-3 ✗ | 74.3% |
-| 3-0 | Vitality | 36.9% | 3-1 ✗ | 63.1% |
-| 0-3 | Astralis | 27.1% | 0-3 ✓ | 27.1% |
-| 0-3 | 100 Thieves | 26.7% | 0-3 ✓ | 26.7% |
-| Advance | FURIA | 53.1% | 3-0 ✗ | 46.9% |
-| Advance | Aurora | 45.8% | 2-3 ✗ | 54.2% |
-| Advance | Spirit | 53.7% | 3-2 ✓ | 53.7% |
-| Advance | Falcons | 51.7% | 1-3 ✗ | 48.3% |
-| Advance | FUT | 42.5% | 3-0 ✗ | 57.5% |
-| Advance | Natus Vincere | 48.3% | 3-2 ✓ | 48.3% |
+| 3-0 | MOUZ | 25.7% | 2-3 no | 74.3% |
+| 3-0 | Vitality | 36.9% | 3-1 no | 63.1% |
+| 0-3 | Astralis | 27.1% | 0-3 yes | 27.1% |
+| 0-3 | 100 Thieves | 26.7% | 0-3 yes | 26.7% |
+| Advance | FURIA | 53.1% | 3-0 no | 46.9% |
+| Advance | Aurora | 45.8% | 2-3 no | 54.2% |
+| Advance | Spirit | 53.7% | 3-2 yes | 53.7% |
+| Advance | Falcons | 51.7% | 1-3 no | 48.3% |
+| Advance | FUT | 42.5% | 3-0 no | 57.5% |
+| Advance | Natus Vincere | 48.3% | 3-2 yes | 48.3% |
 
 **Differences from the optimal card**, fixed one at a time. Each step makes the change that leaves the best card at that point; because picks interact, a later step can gain more than an earlier one. The gains add up to the full gap of +3.8 points of P(≥5):
 1. 3-0: MOUZ → Spirit (Spirit leaves Advance, MOUZ takes its place): +3.8 points
@@ -355,16 +355,16 @@ Expected clears (sum of P(≥5)): 5.9; actual clears: 0. Brier score of P(≥5):
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | Vitality | 36.9% | 3-1 ✗ | 63.1% |
-| 3-0 | Spirit | 32.8% | 3-2 ✗ | 67.2% |
-| 0-3 | Astralis | 27.1% | 0-3 ✓ | 27.1% |
-| 0-3 | 100 Thieves | 26.7% | 0-3 ✓ | 26.7% |
-| Advance | MOUZ | 55.9% | 2-3 ✗ | 44.1% |
-| Advance | FURIA | 53.1% | 3-0 ✗ | 46.9% |
-| Advance | Aurora | 45.8% | 2-3 ✗ | 54.2% |
-| Advance | Falcons | 51.7% | 1-3 ✗ | 48.3% |
-| Advance | FUT | 42.5% | 3-0 ✗ | 57.5% |
-| Advance | G2 | 24.5% | 3-1 ✓ | 24.5% |
+| 3-0 | Vitality | 36.9% | 3-1 no | 63.1% |
+| 3-0 | Spirit | 32.8% | 3-2 no | 67.2% |
+| 0-3 | Astralis | 27.1% | 0-3 yes | 27.1% |
+| 0-3 | 100 Thieves | 26.7% | 0-3 yes | 26.7% |
+| Advance | MOUZ | 55.9% | 2-3 no | 44.1% |
+| Advance | FURIA | 53.1% | 3-0 no | 46.9% |
+| Advance | Aurora | 45.8% | 2-3 no | 54.2% |
+| Advance | Falcons | 51.7% | 1-3 no | 48.3% |
+| Advance | FUT | 42.5% | 3-0 no | 57.5% |
+| Advance | G2 | 24.5% | 3-1 yes | 24.5% |
 
 **Differences from the optimal card**, fixed one at a time. Each step makes the change that leaves the best card at that point; because picks interact, a later step can gain more than an earlier one. The gains add up to the full gap of +6.5 points of P(≥5):
 1. Advance: G2 → Natus Vincere: +6.5 points
@@ -384,16 +384,16 @@ Expected clears (sum of P(≥5)): 5.9; actual clears: 0. Brier score of P(≥5):
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | MOUZ | 25.7% | 2-3 ✗ | 74.3% |
-| 3-0 | Vitality | 36.9% | 3-1 ✗ | 63.1% |
-| 0-3 | Ninjas in Pyjamas | 24.9% | 3-2 ✗ | 75.1% |
-| 0-3 | 100 Thieves | 26.7% | 0-3 ✓ | 26.7% |
-| Advance | FURIA | 53.1% | 3-0 ✗ | 46.9% |
-| Advance | Aurora | 45.8% | 2-3 ✗ | 54.2% |
-| Advance | Spirit | 53.7% | 3-2 ✓ | 53.7% |
-| Advance | BETBOOM | 37.3% | 1-3 ✗ | 62.7% |
-| Advance | Falcons | 51.7% | 1-3 ✗ | 48.3% |
-| Advance | FUT | 42.5% | 3-0 ✗ | 57.5% |
+| 3-0 | MOUZ | 25.7% | 2-3 no | 74.3% |
+| 3-0 | Vitality | 36.9% | 3-1 no | 63.1% |
+| 0-3 | Ninjas in Pyjamas | 24.9% | 3-2 no | 75.1% |
+| 0-3 | 100 Thieves | 26.7% | 0-3 yes | 26.7% |
+| Advance | FURIA | 53.1% | 3-0 no | 46.9% |
+| Advance | Aurora | 45.8% | 2-3 no | 54.2% |
+| Advance | Spirit | 53.7% | 3-2 yes | 53.7% |
+| Advance | BETBOOM | 37.3% | 1-3 no | 62.7% |
+| Advance | Falcons | 51.7% | 1-3 no | 48.3% |
+| Advance | FUT | 42.5% | 3-0 no | 57.5% |
 
 **Differences from the optimal card**, fixed one at a time. Each step makes the change that leaves the best card at that point; because picks interact, a later step can gain more than an earlier one. The gains add up to the full gap of +7.1 points of P(≥5):
 1. 3-0: MOUZ → Spirit (Spirit leaves Advance, MOUZ takes its place): +3.4 points
@@ -411,16 +411,16 @@ None: no single result would have changed whether this card cleared.
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | MOUZ | 25.7% | 2-3 ✗ | 74.3% |
-| 3-0 | Vitality | 36.9% | 3-1 ✗ | 63.1% |
-| 0-3 | Nemiga | 19.3% | 1-3 ✗ | 80.7% |
-| 0-3 | 100 Thieves | 26.7% | 0-3 ✓ | 26.7% |
-| Advance | FURIA | 53.1% | 3-0 ✗ | 46.9% |
-| Advance | Spirit | 53.7% | 3-2 ✓ | 53.7% |
-| Advance | BETBOOM | 37.3% | 1-3 ✗ | 62.7% |
-| Advance | Falcons | 51.7% | 1-3 ✗ | 48.3% |
-| Advance | FUT | 42.5% | 3-0 ✗ | 57.5% |
-| Advance | G2 | 24.5% | 3-1 ✓ | 24.5% |
+| 3-0 | MOUZ | 25.7% | 2-3 no | 74.3% |
+| 3-0 | Vitality | 36.9% | 3-1 no | 63.1% |
+| 0-3 | Nemiga | 19.3% | 1-3 no | 80.7% |
+| 0-3 | 100 Thieves | 26.7% | 0-3 yes | 26.7% |
+| Advance | FURIA | 53.1% | 3-0 no | 46.9% |
+| Advance | Spirit | 53.7% | 3-2 yes | 53.7% |
+| Advance | BETBOOM | 37.3% | 1-3 no | 62.7% |
+| Advance | Falcons | 51.7% | 1-3 no | 48.3% |
+| Advance | FUT | 42.5% | 3-0 no | 57.5% |
+| Advance | G2 | 24.5% | 3-1 yes | 24.5% |
 
 **Differences from the optimal card**, fixed one at a time. Each step makes the change that leaves the best card at that point; because picks interact, a later step can gain more than an earlier one. The gains add up to the full gap of +14.0 points of P(≥5):
 1. Advance: G2 → Natus Vincere: +6.1 points
@@ -439,16 +439,16 @@ None: no single result would have changed whether this card cleared.
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | MOUZ | 25.7% | 2-3 ✗ | 74.3% |
-| 3-0 | Vitality | 36.9% | 3-1 ✗ | 63.1% |
-| 0-3 | 100 Thieves | 26.7% | 0-3 ✓ | 26.7% |
-| 0-3 | Natus Vincere | 6.7% | 3-2 ✗ | 93.3% |
-| Advance | FURIA | 53.1% | 3-0 ✗ | 46.9% |
-| Advance | Aurora | 45.8% | 2-3 ✗ | 54.2% |
-| Advance | Spirit | 53.7% | 3-2 ✓ | 53.7% |
-| Advance | BETBOOM | 37.3% | 1-3 ✗ | 62.7% |
-| Advance | Falcons | 51.7% | 1-3 ✗ | 48.3% |
-| Advance | Legacy | 23.7% | 2-3 ✗ | 76.3% |
+| 3-0 | MOUZ | 25.7% | 2-3 no | 74.3% |
+| 3-0 | Vitality | 36.9% | 3-1 no | 63.1% |
+| 0-3 | 100 Thieves | 26.7% | 0-3 yes | 26.7% |
+| 0-3 | Natus Vincere | 6.7% | 3-2 no | 93.3% |
+| Advance | FURIA | 53.1% | 3-0 no | 46.9% |
+| Advance | Aurora | 45.8% | 2-3 no | 54.2% |
+| Advance | Spirit | 53.7% | 3-2 yes | 53.7% |
+| Advance | BETBOOM | 37.3% | 1-3 no | 62.7% |
+| Advance | Falcons | 51.7% | 1-3 no | 48.3% |
+| Advance | Legacy | 23.7% | 2-3 no | 76.3% |
 
 **Differences from the optimal card**, fixed one at a time. Each step makes the change that leaves the best card at that point; because picks interact, a later step can gain more than an earlier one. The gains add up to the full gap of +16.1 points of P(≥5):
 1. Advance: Legacy → Natus Vincere (Natus Vincere leaves 0-3, Legacy takes its place): +9.3 points
@@ -467,16 +467,16 @@ None: no single result would have changed whether this card cleared.
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | MOUZ | 25.7% | 2-3 ✗ | 74.3% |
-| 3-0 | Vitality | 36.9% | 3-1 ✗ | 63.1% |
-| 0-3 | 100 Thieves | 26.7% | 0-3 ✓ | 26.7% |
-| 0-3 | Natus Vincere | 6.7% | 3-2 ✗ | 93.3% |
-| Advance | FURIA | 53.1% | 3-0 ✗ | 46.9% |
-| Advance | Aurora | 45.8% | 2-3 ✗ | 54.2% |
-| Advance | Spirit | 53.7% | 3-2 ✓ | 53.7% |
-| Advance | BETBOOM | 37.3% | 1-3 ✗ | 62.7% |
-| Advance | Falcons | 51.7% | 1-3 ✗ | 48.3% |
-| Advance | G2 | 24.5% | 3-1 ✓ | 24.5% |
+| 3-0 | MOUZ | 25.7% | 2-3 no | 74.3% |
+| 3-0 | Vitality | 36.9% | 3-1 no | 63.1% |
+| 0-3 | 100 Thieves | 26.7% | 0-3 yes | 26.7% |
+| 0-3 | Natus Vincere | 6.7% | 3-2 no | 93.3% |
+| Advance | FURIA | 53.1% | 3-0 no | 46.9% |
+| Advance | Aurora | 45.8% | 2-3 no | 54.2% |
+| Advance | Spirit | 53.7% | 3-2 yes | 53.7% |
+| Advance | BETBOOM | 37.3% | 1-3 no | 62.7% |
+| Advance | Falcons | 51.7% | 1-3 no | 48.3% |
+| Advance | G2 | 24.5% | 3-1 yes | 24.5% |
 
 **Differences from the optimal card**, fixed one at a time. Each step makes the change that leaves the best card at that point; because picks interact, a later step can gain more than an earlier one. The gains add up to the full gap of +16.3 points of P(≥5):
 1. Advance: G2 → Natus Vincere (Natus Vincere leaves 0-3, G2 takes its place): +10.3 points

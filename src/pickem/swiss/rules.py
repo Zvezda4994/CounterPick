@@ -1,8 +1,20 @@
 """Swiss-stage rules from Valve's CS Major Supplemental Rulebook.
 
-Every constant here cites the rulebook lines it implements, at a pinned commit, so a rule change
-upstream shows up as a reviewable diff rather than a silent drift. See CLAUDE.md for the
-interpretation of the ambiguous clauses.
+Every constant cites the rulebook lines it implements at commit 621b7d9
+(major-supplemental-rulebook.md L164-L272; the Swiss text hasn't changed since 2025-01-16). If
+upstream changes, update the pin and rerun tests/swiss/test_austin_2025.py.
+
+How I read the parts that are open to interpretation:
+
+- Within each W-L group, teams are ordered by mid-stage seed: record, then Difficulty (Buchholz,
+  opponents' current W-L) descending, then initial seed.
+- Rounds 2-3, "lowest available non-rematch": greedy with lookahead, i.e. the first rematch-free
+  matching in high-low order.
+- Rounds 4-5: the first rematch-free row of the 15-row table. If every row has a rematch, the
+  row with the fewest, top-most first.
+
+Checked by replaying all three Austin 2025 Swiss stages (pairings, Valve's published Difficulty
+and next-stage seeds).
 """
 
 from __future__ import annotations

@@ -6,9 +6,9 @@ Results from https://liquipedia.net/counterstrike/PGL/2026/Singapore/Stage_2 (ad
 
 | # | Card | Source | Approach | Overlap | P(≥5) | P(≥6) | E[correct] | Correct | Cleared |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Mine (submitted) | me | optimizer pick | 10/10 | 41.0% | 18.1% | 4.19 | 6 | ✓ |
-| 2 | Optimizer #1 | optimizer | optimizer pick | 10/10 | 41.0% | 18.1% | 4.19 | 6 | ✓ |
-| 3 | Seed chalk | seed chalk | seed chalk | 5/10 | 25.8% | 9.1% | 3.64 | 5 | ✓ |
+| 1 | Mine (submitted) | me | optimizer pick | 10/10 | 41.0% | 18.1% | 4.19 | 6 | yes |
+| 2 | Optimizer #1 | optimizer | optimizer pick | 10/10 | 41.0% | 18.1% | 4.19 | 6 | yes |
+| 3 | Seed chalk | seed chalk | seed chalk | 5/10 | 25.8% | 9.1% | 3.64 | 5 | yes |
 
 Cards that cleared: 3, average P(≥5) 36.0%. Cards that didn't: 0, average P(≥5) n/a.
 
@@ -43,16 +43,16 @@ Expected clears (sum of P(≥5)): 1.1; actual clears: 3. Brier score of P(≥5):
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | FUT | 33.3% | 3-0 ✓ | 33.3% |
-| 3-0 | Natus Vincere | 35.1% | 3-2 ✗ | 64.9% |
-| 0-3 | Imperial | 30.1% | 0-3 ✓ | 30.1% |
-| 0-3 | Lynn Vision | 38.2% | 0-3 ✓ | 38.2% |
-| Advance | Nemiga | 50.4% | 3-2 ✓ | 50.4% |
-| Advance | G2 | 47.6% | 3-0 ✗ | 52.4% |
-| Advance | 1win | 42.1% | 3-1 ✓ | 42.1% |
-| Advance | The MongolZ | 46.3% | 2-3 ✗ | 53.7% |
-| Advance | Ninjas in Pyjamas | 45.5% | 3-1 ✓ | 45.5% |
-| Advance | PARIVISION | 50.8% | 1-3 ✗ | 49.2% |
+| 3-0 | FUT | 33.3% | 3-0 yes | 33.3% |
+| 3-0 | Natus Vincere | 35.1% | 3-2 no | 64.9% |
+| 0-3 | Imperial | 30.1% | 0-3 yes | 30.1% |
+| 0-3 | Lynn Vision | 38.2% | 0-3 yes | 38.2% |
+| Advance | Nemiga | 50.4% | 3-2 yes | 50.4% |
+| Advance | G2 | 47.6% | 3-0 no | 52.4% |
+| Advance | 1win | 42.1% | 3-1 yes | 42.1% |
+| Advance | The MongolZ | 46.3% | 2-3 no | 53.7% |
+| Advance | Ninjas in Pyjamas | 45.5% | 3-1 yes | 45.5% |
+| Advance | PARIVISION | 50.8% | 1-3 no | 49.2% |
 
 **Identical to the optimal card.**
 
@@ -70,16 +70,16 @@ Expected clears (sum of P(≥5)): 1.1; actual clears: 3. Brier score of P(≥5):
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | FUT | 33.3% | 3-0 ✓ | 33.3% |
-| 3-0 | Natus Vincere | 35.1% | 3-2 ✗ | 64.9% |
-| 0-3 | Imperial | 30.1% | 0-3 ✓ | 30.1% |
-| 0-3 | Lynn Vision | 38.2% | 0-3 ✓ | 38.2% |
-| Advance | Nemiga | 50.4% | 3-2 ✓ | 50.4% |
-| Advance | G2 | 47.6% | 3-0 ✗ | 52.4% |
-| Advance | 1win | 42.1% | 3-1 ✓ | 42.1% |
-| Advance | The MongolZ | 46.3% | 2-3 ✗ | 53.7% |
-| Advance | Ninjas in Pyjamas | 45.5% | 3-1 ✓ | 45.5% |
-| Advance | PARIVISION | 50.8% | 1-3 ✗ | 49.2% |
+| 3-0 | FUT | 33.3% | 3-0 yes | 33.3% |
+| 3-0 | Natus Vincere | 35.1% | 3-2 no | 64.9% |
+| 0-3 | Imperial | 30.1% | 0-3 yes | 30.1% |
+| 0-3 | Lynn Vision | 38.2% | 0-3 yes | 38.2% |
+| Advance | Nemiga | 50.4% | 3-2 yes | 50.4% |
+| Advance | G2 | 47.6% | 3-0 no | 52.4% |
+| Advance | 1win | 42.1% | 3-1 yes | 42.1% |
+| Advance | The MongolZ | 46.3% | 2-3 no | 53.7% |
+| Advance | Ninjas in Pyjamas | 45.5% | 3-1 yes | 45.5% |
+| Advance | PARIVISION | 50.8% | 1-3 no | 49.2% |
 
 **Identical to the optimal card.**
 
@@ -97,16 +97,16 @@ Expected clears (sum of P(≥5)): 1.1; actual clears: 3. Brier score of P(≥5):
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | FUT | 33.3% | 3-0 ✓ | 33.3% |
-| 3-0 | Nemiga | 19.2% | 3-2 ✗ | 80.8% |
-| 0-3 | Lynn Vision | 38.2% | 0-3 ✓ | 38.2% |
-| 0-3 | 100 Thieves | 13.3% | 3-2 ✗ | 86.7% |
-| Advance | G2 | 47.6% | 3-0 ✗ | 52.4% |
-| Advance | 1win | 42.1% | 3-1 ✓ | 42.1% |
-| Advance | Natus Vincere | 54.4% | 3-2 ✓ | 54.4% |
-| Advance | Astralis | 28.1% | 3-1 ✓ | 28.1% |
-| Advance | The MongolZ | 46.3% | 2-3 ✗ | 53.7% |
-| Advance | MIBR | 41.0% | 2-3 ✗ | 59.0% |
+| 3-0 | FUT | 33.3% | 3-0 yes | 33.3% |
+| 3-0 | Nemiga | 19.2% | 3-2 no | 80.8% |
+| 0-3 | Lynn Vision | 38.2% | 0-3 yes | 38.2% |
+| 0-3 | 100 Thieves | 13.3% | 3-2 no | 86.7% |
+| Advance | G2 | 47.6% | 3-0 no | 52.4% |
+| Advance | 1win | 42.1% | 3-1 yes | 42.1% |
+| Advance | Natus Vincere | 54.4% | 3-2 yes | 54.4% |
+| Advance | Astralis | 28.1% | 3-1 yes | 28.1% |
+| Advance | The MongolZ | 46.3% | 2-3 no | 53.7% |
+| Advance | MIBR | 41.0% | 2-3 no | 59.0% |
 
 **Differences from the optimal card**, fixed one at a time. Each step makes the change that leaves the best card at that point; because picks interact, a later step can gain more than an earlier one. The gains add up to the full gap of +15.2 points of P(≥5):
 1. Advance: Astralis → PARIVISION: +5.7 points

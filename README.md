@@ -82,12 +82,12 @@ Every card I can find (analysts, friends, mine, the optimizer, seed chalk) is sc
 <!-- leaderboard:singapore_stage1 -->
 | # | Card | Source | Approach | Overlap | P(≥5) | P(≥6) | E[correct] | Correct | Cleared |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Mine (submitted) | me | optimizer pick | 10/10 | 41.6% | 18.7% | 4.21 | 1 | ✗ |
-| 2 | Optimizer #1 | optimizer | optimizer pick | 10/10 | 41.6% | 18.7% | 4.21 | 1 | ✗ |
-| 3 | timsunmey7143 | community | two dark horses to 3-0; 3-0 favourites in Advance | 5/10 | 37.6% | 15.2% | 4.10 | 4 | ✗ |
-| 4 | Seed chalk | seed chalk | seed chalk | 6/10 | 37.1% | 15.7% | 4.10 | 4 | ✗ |
-| 5 | YouTube sim | analyst | one dark horse to 3-0; 3-0 favourite in Advance | 7/10 | 36.9% | 15.0% | 4.09 | 4 | ✗ |
-| 6 | Friend 1 | friend | two dark horses to 3-0; 3-0 favourite in Advance | 5/10 | 34.9% | 13.7% | 3.98 | 2 | ✗ |
+| 1 | Mine (submitted) | me | optimizer pick | 10/10 | 41.6% | 18.7% | 4.21 | 1 | no |
+| 2 | Optimizer #1 | optimizer | optimizer pick | 10/10 | 41.6% | 18.7% | 4.21 | 1 | no |
+| 3 | timsunmey7143 | community | two dark horses to 3-0; 3-0 favourites in Advance | 5/10 | 37.6% | 15.2% | 4.10 | 4 | no |
+| 4 | Seed chalk | seed chalk | seed chalk | 6/10 | 37.1% | 15.7% | 4.10 | 4 | no |
+| 5 | YouTube sim | analyst | one dark horse to 3-0; 3-0 favourite in Advance | 7/10 | 36.9% | 15.0% | 4.09 | 4 | no |
+| 6 | Friend 1 | friend | two dark horses to 3-0; 3-0 favourite in Advance | 5/10 | 34.9% | 13.7% | 3.98 | 2 | no |
 
 Cards that cleared: 0, average P(≥5) n/a. Cards that didn't: 6, average P(≥5) 38.3%.
 
@@ -101,9 +101,9 @@ Full analysis: [leaderboards/singapore_stage1.md](leaderboards/singapore_stage1.
 <!-- leaderboard:singapore_stage2 -->
 | # | Card | Source | Approach | Overlap | P(≥5) | P(≥6) | E[correct] | Correct | Cleared |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Mine (submitted) | me | optimizer pick | 10/10 | 41.0% | 18.1% | 4.19 | 6 | ✓ |
-| 2 | Optimizer #1 | optimizer | optimizer pick | 10/10 | 41.0% | 18.1% | 4.19 | 6 | ✓ |
-| 3 | Seed chalk | seed chalk | seed chalk | 5/10 | 25.8% | 9.1% | 3.64 | 5 | ✓ |
+| 1 | Mine (submitted) | me | optimizer pick | 10/10 | 41.0% | 18.1% | 4.19 | 6 | yes |
+| 2 | Optimizer #1 | optimizer | optimizer pick | 10/10 | 41.0% | 18.1% | 4.19 | 6 | yes |
+| 3 | Seed chalk | seed chalk | seed chalk | 5/10 | 25.8% | 9.1% | 3.64 | 5 | yes |
 
 Cards that cleared: 3, average P(≥5) 36.0%. Cards that didn't: 0, average P(≥5) n/a.
 
@@ -117,22 +117,22 @@ Full analysis: [leaderboards/singapore_stage2.md](leaderboards/singapore_stage2.
 <!-- leaderboard:singapore_stage3 -->
 | # | Card | Source | Approach | Overlap | P(≥5) | P(≥6) | E[correct] | Correct | Cleared |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Book favourites | common method | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | 3 | ✗ |
-| 2 | Mine (submitted) | me | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | 3 | ✗ |
-| 3 | Optimizer #1 | optimizer | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | 3 | ✗ |
-| 4 | Optimizer #2 | optimizer | one surprise 0-3 | 9/10 | 41.2% | 18.5% | 4.19 | 2 | ✗ |
-| 5 | Optimizer #3 | optimizer | one surprise 0-3 | 9/10 | 40.8% | 18.0% | 4.19 | 2 | ✗ |
-| 6 | V2 | me-variant | one surprise 0-3 | 9/10 | 40.8% | 18.0% | 4.19 | 2 | ✗ |
-| 7 | Optimizer #4 | optimizer | one surprise 0-3 | 9/10 | 40.8% | 18.2% | 4.16 | 2 | ✗ |
-| 8 | Optimizer #5 | optimizer | chalk | 9/10 | 40.5% | 17.8% | 4.16 | 3 | ✗ |
-| 9 | V6 | me-variant | one surprise 0-3 | 9/10 | 39.3% | 17.1% | 4.13 | 2 | ✗ |
-| 10 | V3 | me-variant | chalk | 9/10 | 39.0% | 17.0% | 4.10 | 2 | ✗ |
-| 11 | V1 | me-variant | one dark horse to 3-0; 3-0 favourite in Advance | 8/10 | 38.0% | 16.7% | 4.12 | 4 | ✗ |
-| 12 | V4 | me-variant | chalk | 9/10 | 35.3% | 14.6% | 3.97 | 3 | ✗ |
-| 13 | V5 | me-variant | one dark horse to 3-0; one surprise 0-3; 3-0 favourite in Advance | 6/10 | 34.7% | 14.7% | 3.98 | 2 | ✗ |
-| 14 | Me A | me | one dark horse to 3-0; one surprise 0-3; contrarian advances; 3-0 favourite in Advance | 5/10 | 27.8% | 10.6% | 3.71 | 3 | ✗ |
-| 15 | Seed chalk | seed chalk | seed chalk | 5/10 | 25.7% | 9.9% | 3.61 | 2 | ✗ |
-| 16 | Me B | me | one dark horse to 3-0; one surprise 0-3; 3-0 favourite in Advance | 5/10 | 25.5% | 9.5% | 3.62 | 3 | ✗ |
+| 1 | Book favourites | common method | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | 3 | no |
+| 2 | Mine (submitted) | me | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | 3 | no |
+| 3 | Optimizer #1 | optimizer | optimizer pick | 10/10 | 41.8% | 19.0% | 4.21 | 3 | no |
+| 4 | Optimizer #2 | optimizer | one surprise 0-3 | 9/10 | 41.2% | 18.5% | 4.19 | 2 | no |
+| 5 | Optimizer #3 | optimizer | one surprise 0-3 | 9/10 | 40.8% | 18.0% | 4.19 | 2 | no |
+| 6 | V2 | me-variant | one surprise 0-3 | 9/10 | 40.8% | 18.0% | 4.19 | 2 | no |
+| 7 | Optimizer #4 | optimizer | one surprise 0-3 | 9/10 | 40.8% | 18.2% | 4.16 | 2 | no |
+| 8 | Optimizer #5 | optimizer | chalk | 9/10 | 40.5% | 17.8% | 4.16 | 3 | no |
+| 9 | V6 | me-variant | one surprise 0-3 | 9/10 | 39.3% | 17.1% | 4.13 | 2 | no |
+| 10 | V3 | me-variant | chalk | 9/10 | 39.0% | 17.0% | 4.10 | 2 | no |
+| 11 | V1 | me-variant | one dark horse to 3-0; 3-0 favourite in Advance | 8/10 | 38.0% | 16.7% | 4.12 | 4 | no |
+| 12 | V4 | me-variant | chalk | 9/10 | 35.3% | 14.6% | 3.97 | 3 | no |
+| 13 | V5 | me-variant | one dark horse to 3-0; one surprise 0-3; 3-0 favourite in Advance | 6/10 | 34.7% | 14.7% | 3.98 | 2 | no |
+| 14 | Me A | me | one dark horse to 3-0; one surprise 0-3; contrarian advances; 3-0 favourite in Advance | 5/10 | 27.8% | 10.6% | 3.71 | 3 | no |
+| 15 | Seed chalk | seed chalk | seed chalk | 5/10 | 25.7% | 9.9% | 3.61 | 2 | no |
+| 16 | Me B | me | one dark horse to 3-0; one surprise 0-3; 3-0 favourite in Advance | 5/10 | 25.5% | 9.5% | 3.62 | 3 | no |
 
 Cards that cleared: 0, average P(≥5) n/a. Cards that didn't: 16, average P(≥5) 37.2%.
 

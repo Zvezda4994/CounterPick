@@ -6,12 +6,12 @@ Results from https://liquipedia.net/counterstrike/PGL/2026/Singapore/Stage_1 (ad
 
 | # | Card | Source | Approach | Overlap | P(≥5) | P(≥6) | E[correct] | Correct | Cleared |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Mine (submitted) | me | optimizer pick | 10/10 | 41.6% | 18.7% | 4.21 | 1 | ✗ |
-| 2 | Optimizer #1 | optimizer | optimizer pick | 10/10 | 41.6% | 18.7% | 4.21 | 1 | ✗ |
-| 3 | timsunmey7143 | community | two dark horses to 3-0; 3-0 favourites in Advance | 5/10 | 37.6% | 15.2% | 4.10 | 4 | ✗ |
-| 4 | Seed chalk | seed chalk | seed chalk | 6/10 | 37.1% | 15.7% | 4.10 | 4 | ✗ |
-| 5 | YouTube sim | analyst | one dark horse to 3-0; 3-0 favourite in Advance | 7/10 | 36.9% | 15.0% | 4.09 | 4 | ✗ |
-| 6 | Friend 1 | friend | two dark horses to 3-0; 3-0 favourite in Advance | 5/10 | 34.9% | 13.7% | 3.98 | 2 | ✗ |
+| 1 | Mine (submitted) | me | optimizer pick | 10/10 | 41.6% | 18.7% | 4.21 | 1 | no |
+| 2 | Optimizer #1 | optimizer | optimizer pick | 10/10 | 41.6% | 18.7% | 4.21 | 1 | no |
+| 3 | timsunmey7143 | community | two dark horses to 3-0; 3-0 favourites in Advance | 5/10 | 37.6% | 15.2% | 4.10 | 4 | no |
+| 4 | Seed chalk | seed chalk | seed chalk | 6/10 | 37.1% | 15.7% | 4.10 | 4 | no |
+| 5 | YouTube sim | analyst | one dark horse to 3-0; 3-0 favourite in Advance | 7/10 | 36.9% | 15.0% | 4.09 | 4 | no |
+| 6 | Friend 1 | friend | two dark horses to 3-0; 3-0 favourite in Advance | 5/10 | 34.9% | 13.7% | 3.98 | 2 | no |
 
 Cards that cleared: 0, average P(≥5) n/a. Cards that didn't: 6, average P(≥5) 38.3%.
 
@@ -46,16 +46,16 @@ Expected clears (sum of P(≥5)): 2.3; actual clears: 0. Brier score of P(≥5):
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | PARIVISION | 25.3% | 3-1 ✗ | 74.7% |
-| 3-0 | 100 Thieves | 26.8% | 3-2 ✗ | 73.2% |
-| 0-3 | Chinggis Warriors | 51.7% | 1-3 ✗ | 48.3% |
-| 0-3 | Lynn Vision | 29.8% | 3-2 ✗ | 70.2% |
-| Advance | Ninjas in Pyjamas | 50.1% | 3-0 ✗ | 49.9% |
-| Advance | HEROIC | 49.8% | 2-3 ✗ | 50.2% |
-| Advance | FaZe | 50.3% | 1-3 ✗ | 49.7% |
-| Advance | Liquid | 52.3% | 3-1 ✓ | 52.3% |
-| Advance | M80 | 42.4% | 2-3 ✗ | 57.6% |
-| Advance | GOSH | 42.1% | 0-3 ✗ | 57.9% |
+| 3-0 | PARIVISION | 25.3% | 3-1 no | 74.7% |
+| 3-0 | 100 Thieves | 26.8% | 3-2 no | 73.2% |
+| 0-3 | Chinggis Warriors | 51.7% | 1-3 no | 48.3% |
+| 0-3 | Lynn Vision | 29.8% | 3-2 no | 70.2% |
+| Advance | Ninjas in Pyjamas | 50.1% | 3-0 no | 49.9% |
+| Advance | HEROIC | 49.8% | 2-3 no | 50.2% |
+| Advance | FaZe | 50.3% | 1-3 no | 49.7% |
+| Advance | Liquid | 52.3% | 3-1 yes | 52.3% |
+| Advance | M80 | 42.4% | 2-3 no | 57.6% |
+| Advance | GOSH | 42.1% | 0-3 no | 57.9% |
 
 **Identical to the optimal card.**
 
@@ -70,16 +70,16 @@ None: no single result would have changed whether this card cleared.
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | PARIVISION | 25.3% | 3-1 ✗ | 74.7% |
-| 3-0 | 100 Thieves | 26.8% | 3-2 ✗ | 73.2% |
-| 0-3 | Chinggis Warriors | 51.7% | 1-3 ✗ | 48.3% |
-| 0-3 | Lynn Vision | 29.8% | 3-2 ✗ | 70.2% |
-| Advance | Ninjas in Pyjamas | 50.1% | 3-0 ✗ | 49.9% |
-| Advance | HEROIC | 49.8% | 2-3 ✗ | 50.2% |
-| Advance | FaZe | 50.3% | 1-3 ✗ | 49.7% |
-| Advance | Liquid | 52.3% | 3-1 ✓ | 52.3% |
-| Advance | M80 | 42.4% | 2-3 ✗ | 57.6% |
-| Advance | GOSH | 42.1% | 0-3 ✗ | 57.9% |
+| 3-0 | PARIVISION | 25.3% | 3-1 no | 74.7% |
+| 3-0 | 100 Thieves | 26.8% | 3-2 no | 73.2% |
+| 0-3 | Chinggis Warriors | 51.7% | 1-3 no | 48.3% |
+| 0-3 | Lynn Vision | 29.8% | 3-2 no | 70.2% |
+| Advance | Ninjas in Pyjamas | 50.1% | 3-0 no | 49.9% |
+| Advance | HEROIC | 49.8% | 2-3 no | 50.2% |
+| Advance | FaZe | 50.3% | 1-3 no | 49.7% |
+| Advance | Liquid | 52.3% | 3-1 yes | 52.3% |
+| Advance | M80 | 42.4% | 2-3 no | 57.6% |
+| Advance | GOSH | 42.1% | 0-3 no | 57.9% |
 
 **Identical to the optimal card.**
 
@@ -94,16 +94,16 @@ None: no single result would have changed whether this card cleared.
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | Ninjas in Pyjamas | 20.4% | 3-0 ✓ | 20.4% |
-| 3-0 | HEROIC | 21.1% | 2-3 ✗ | 78.9% |
-| 0-3 | Chinggis Warriors | 51.7% | 1-3 ✗ | 48.3% |
-| 0-3 | Lynn Vision | 29.8% | 3-2 ✗ | 70.2% |
-| Advance | PARIVISION | 52.6% | 3-1 ✓ | 52.6% |
-| Advance | FaZe | 50.3% | 1-3 ✗ | 49.7% |
-| Advance | Liquid | 52.3% | 3-1 ✓ | 52.3% |
-| Advance | 100 Thieves | 50.3% | 3-2 ✓ | 50.3% |
-| Advance | M80 | 42.4% | 2-3 ✗ | 57.6% |
-| Advance | DENDELE | 39.1% | 0-3 ✗ | 60.9% |
+| 3-0 | Ninjas in Pyjamas | 20.4% | 3-0 yes | 20.4% |
+| 3-0 | HEROIC | 21.1% | 2-3 no | 78.9% |
+| 0-3 | Chinggis Warriors | 51.7% | 1-3 no | 48.3% |
+| 0-3 | Lynn Vision | 29.8% | 3-2 no | 70.2% |
+| Advance | PARIVISION | 52.6% | 3-1 yes | 52.6% |
+| Advance | FaZe | 50.3% | 1-3 no | 49.7% |
+| Advance | Liquid | 52.3% | 3-1 yes | 52.3% |
+| Advance | 100 Thieves | 50.3% | 3-2 yes | 50.3% |
+| Advance | M80 | 42.4% | 2-3 no | 57.6% |
+| Advance | DENDELE | 39.1% | 0-3 no | 60.9% |
 
 **Differences from the optimal card**, fixed one at a time. Each step makes the change that leaves the best card at that point; because picks interact, a later step can gain more than an earlier one. The gains add up to the full gap of +4.1 points of P(≥5):
 1. 3-0: Ninjas in Pyjamas → 100 Thieves (100 Thieves leaves Advance, Ninjas in Pyjamas takes its place): +2.7 points
@@ -127,16 +127,16 @@ None: no single result would have changed whether this card cleared.
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | Ninjas in Pyjamas | 20.4% | 3-0 ✓ | 20.4% |
-| 3-0 | PARIVISION | 25.3% | 3-1 ✗ | 74.7% |
-| 0-3 | Chinggis Warriors | 51.7% | 1-3 ✗ | 48.3% |
-| 0-3 | Lynn Vision | 29.8% | 3-2 ✗ | 70.2% |
-| Advance | HEROIC | 49.8% | 2-3 ✗ | 50.2% |
-| Advance | FaZe | 50.3% | 1-3 ✗ | 49.7% |
-| Advance | Liquid | 52.3% | 3-1 ✓ | 52.3% |
-| Advance | Eternal Fire | 36.5% | 3-1 ✓ | 36.5% |
-| Advance | 100 Thieves | 50.3% | 3-2 ✓ | 50.3% |
-| Advance | 9z | 43.2% | 1-3 ✗ | 56.8% |
+| 3-0 | Ninjas in Pyjamas | 20.4% | 3-0 yes | 20.4% |
+| 3-0 | PARIVISION | 25.3% | 3-1 no | 74.7% |
+| 0-3 | Chinggis Warriors | 51.7% | 1-3 no | 48.3% |
+| 0-3 | Lynn Vision | 29.8% | 3-2 no | 70.2% |
+| Advance | HEROIC | 49.8% | 2-3 no | 50.2% |
+| Advance | FaZe | 50.3% | 1-3 no | 49.7% |
+| Advance | Liquid | 52.3% | 3-1 yes | 52.3% |
+| Advance | Eternal Fire | 36.5% | 3-1 yes | 36.5% |
+| Advance | 100 Thieves | 50.3% | 3-2 yes | 50.3% |
+| Advance | 9z | 43.2% | 1-3 no | 56.8% |
 
 **Differences from the optimal card**, fixed one at a time. Each step makes the change that leaves the best card at that point; because picks interact, a later step can gain more than an earlier one. The gains add up to the full gap of +4.5 points of P(≥5):
 1. 3-0: Ninjas in Pyjamas → 100 Thieves (100 Thieves leaves Advance, Ninjas in Pyjamas takes its place): +2.9 points
@@ -160,16 +160,16 @@ None: no single result would have changed whether this card cleared.
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | Ninjas in Pyjamas | 20.4% | 3-0 ✓ | 20.4% |
-| 3-0 | PARIVISION | 25.3% | 3-1 ✗ | 74.7% |
-| 0-3 | Chinggis Warriors | 51.7% | 1-3 ✗ | 48.3% |
-| 0-3 | Lynn Vision | 29.8% | 3-2 ✗ | 70.2% |
-| Advance | HEROIC | 49.8% | 2-3 ✗ | 50.2% |
-| Advance | FaZe | 50.3% | 1-3 ✗ | 49.7% |
-| Advance | Liquid | 52.3% | 3-1 ✓ | 52.3% |
-| Advance | Eternal Fire | 36.5% | 3-1 ✓ | 36.5% |
-| Advance | 100 Thieves | 50.3% | 3-2 ✓ | 50.3% |
-| Advance | M80 | 42.4% | 2-3 ✗ | 57.6% |
+| 3-0 | Ninjas in Pyjamas | 20.4% | 3-0 yes | 20.4% |
+| 3-0 | PARIVISION | 25.3% | 3-1 no | 74.7% |
+| 0-3 | Chinggis Warriors | 51.7% | 1-3 no | 48.3% |
+| 0-3 | Lynn Vision | 29.8% | 3-2 no | 70.2% |
+| Advance | HEROIC | 49.8% | 2-3 no | 50.2% |
+| Advance | FaZe | 50.3% | 1-3 no | 49.7% |
+| Advance | Liquid | 52.3% | 3-1 yes | 52.3% |
+| Advance | Eternal Fire | 36.5% | 3-1 yes | 36.5% |
+| Advance | 100 Thieves | 50.3% | 3-2 yes | 50.3% |
+| Advance | M80 | 42.4% | 2-3 no | 57.6% |
 
 **Differences from the optimal card**, fixed one at a time. Each step makes the change that leaves the best card at that point; because picks interact, a later step can gain more than an earlier one. The gains add up to the full gap of +4.7 points of P(≥5):
 1. 3-0: Ninjas in Pyjamas → 100 Thieves (100 Thieves leaves Advance, Ninjas in Pyjamas takes its place): +3.1 points
@@ -193,16 +193,16 @@ None: no single result would have changed whether this card cleared.
 
 | Slot | Team | P(correct) | Result | Model P(that result) |
 |---|---|---|---|---|
-| 3-0 | FaZe | 22.5% | 1-3 ✗ | 77.5% |
-| 3-0 | Liquid | 19.4% | 3-1 ✗ | 80.6% |
-| 0-3 | Chinggis Warriors | 51.7% | 1-3 ✗ | 48.3% |
-| 0-3 | Lynn Vision | 29.8% | 3-2 ✗ | 70.2% |
-| Advance | Ninjas in Pyjamas | 50.1% | 3-0 ✗ | 49.9% |
-| Advance | PARIVISION | 52.6% | 3-1 ✓ | 52.6% |
-| Advance | HEROIC | 49.8% | 2-3 ✗ | 50.2% |
-| Advance | Eternal Fire | 36.5% | 3-1 ✓ | 36.5% |
-| Advance | 9z | 43.2% | 1-3 ✗ | 56.8% |
-| Advance | M80 | 42.4% | 2-3 ✗ | 57.6% |
+| 3-0 | FaZe | 22.5% | 1-3 no | 77.5% |
+| 3-0 | Liquid | 19.4% | 3-1 no | 80.6% |
+| 0-3 | Chinggis Warriors | 51.7% | 1-3 no | 48.3% |
+| 0-3 | Lynn Vision | 29.8% | 3-2 no | 70.2% |
+| Advance | Ninjas in Pyjamas | 50.1% | 3-0 no | 49.9% |
+| Advance | PARIVISION | 52.6% | 3-1 yes | 52.6% |
+| Advance | HEROIC | 49.8% | 2-3 no | 50.2% |
+| Advance | Eternal Fire | 36.5% | 3-1 yes | 36.5% |
+| Advance | 9z | 43.2% | 1-3 no | 56.8% |
+| Advance | M80 | 42.4% | 2-3 no | 57.6% |
 
 **Differences from the optimal card**, fixed one at a time. Each step makes the change that leaves the best card at that point; because picks interact, a later step can gain more than an earlier one. The gains add up to the full gap of +6.7 points of P(≥5):
 1. 3-0: Liquid → 100 Thieves: +2.5 points
