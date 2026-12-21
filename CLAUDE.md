@@ -37,6 +37,11 @@ Goal: maximize P(>=5 correct picks) per Swiss stage of the PGL Singapore Major 2
 - Seeds = final Stage 3 mid-stage seeds (rulebook L253-L254); QF 1v8, 4v5 (half A) and 2v7, 3v6 (half B).
 - Format is a setting: "singapore" (default; BO5 final + BO3 third-place match, per Liquipedia PGL/2026/Singapore/Playoffs) vs "rulebook" (all BO3, no third-place match). BO5 = p^3(1+3q+6q^2).
 - All 256 bracket outcomes are enumerated exactly; strength uncertainty = average over draws (search draws vs report draws). Brute force: 128 bracket-consistent picks, 2,048 independent per-round picks. Default objective: >=2 QF AND >=1 SF AND GF correct. Which pick rule applies in-game is still to be confirmed.
+- `--odds` fits the 8 playoff strengths from an odds sheet (playoffs/odds.py).
+  - Inputs: QF lines, reach-final and win-Major odds, with margins removed (power method).
+  - Fit: logit residuals against the exact bracket probabilities, with the VRS prior and a Laplace covariance, as in the Swiss fit.
+- `--min-challenges k` passes if at least k of the three challenges pass (Singapore 2026: 2).
+- `--freeze NAME` writes snapshots/NAME.json with provenance, plus cards/NAME.csv (columns qf_1-4, sf_1-2, gf). It never replaces an existing snapshot.
 
 ## HLTV fantasy (src/pickem/fantasy/, pickem-fantasy)
 - Rules are from HLTV's game page (fantasy/676, 2026-11-21). Re-check them before each stage's draft. Each Major stage is its own fantasy game.

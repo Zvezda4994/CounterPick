@@ -122,3 +122,22 @@ def test_parse_picks() -> None:
 def test_parse_picks_errors(text: str, message: str) -> None:
     with pytest.raises(ValueError, match=message):
         parse_picks(text, BRACKET)
+
+
+def test_k_of_three_challenges() -> None:
+    from pickem.playoffs.picks import (
+        Objective,
+        challenges,
+        consistent_picks,
+        correct_counts,
+        hits,
+    )
+
+    picks = consistent_picks()
+    correct = correct_counts(picks)
+    all3, two, one = (hits(correct, Objective(min_challenges=k)) for k in (3, 2, 1))
+    assert (all3 <= two).all() and (two <= one).all() and (two & ~all3).any()
+    qf, sf, gf = challenges(correct, Objective())
+    assert (two == (qf.astype(int) + sf + gf >= 2)).all()
+    with pytest.raises(ValueError, match="min_challenges"):
+        Objective(min_challenges=0)

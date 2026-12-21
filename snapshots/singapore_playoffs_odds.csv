@@ -1,0 +1,13 @@
+# PGL Major Singapore 2026 playoffs odds sheet for pickem-playoffs --odds (decimal odds).
+# Captured 2026-12-07 ~18:00 AST: qf_odds Pinnacle match moneyline; reach_final_odds and
+# win_major_odds Thunderpick. Seeds = final Stage 3 mid-stage seeds (Liquipedia Stage 3 replay);
+# QF 1v8, 4v5 (half A, SF2 in the user's naming) and 2v7, 3v6 (half B, SF1). VRS points from data/stage3_odds.csv.
+seed,team,vrs_points,qf_opponent,qf_odds,reach_final_odds,win_major_odds
+1,FURIA,1912,Spirit,1.826,3.25,4.50
+2,FUT,1721,Natus Vincere,1.925,2.40,6.00
+3,G2,1616,Ninjas in Pyjamas,1.675,5.00,15.00
+4,Vitality,1922,1win,1.178,2.20,3.00
+5,1win,1598,Vitality,5.340,15.00,35.00
+6,Ninjas in Pyjamas,1564,G2,2.260,6.50,20.00
+7,Natus Vincere,1589,FUT,1.925,3.25,10.00
+8,Spirit,1842,FURIA,2.040,4.00,5.50

@@ -75,19 +75,28 @@ def picks_for(mode: Mode) -> tuple[PlayoffPick, ...]:
 
 @dataclass(frozen=True)
 class Objective:
-    """Pick'Em goal: at least ``min_qf`` QF, ``min_sf`` SF and ``min_gf`` GF picks correct."""
+    """Pick'Em goal over three challenges (at least ``min_qf`` QF, ``min_sf`` SF and ``min_gf``
+    GF picks correct): pass at least ``min_challenges`` of them (3 = all, the default)."""
 
     min_qf: int = 2
     min_sf: int = 1
     min_gf: int = 1
+    min_challenges: int = 3
 
     def __post_init__(self) -> None:
         if not (0 <= self.min_qf <= 4 and 0 <= self.min_sf <= 2 and 0 <= self.min_gf <= 1):
             raise ValueError("thresholds must be within 0-4 (QF), 0-2 (SF) and 0-1 (GF)")
+        if not 1 <= self.min_challenges <= 3:
+            raise ValueError("min_challenges must be 1, 2 or 3")
 
     def describe(self) -> str:
-        final = " AND GF correct" if self.min_gf else ""
-        return f">={self.min_qf} QF correct AND >={self.min_sf} SF correct{final}"
+        if self.min_challenges == 3:
+            final = " AND GF correct" if self.min_gf else ""
+            return f">={self.min_qf} QF correct AND >={self.min_sf} SF correct{final}"
+        return (
+            f"at least {self.min_challenges} of: >={self.min_qf} QF correct, "
+            f">={self.min_sf} SF correct, >={self.min_gf} GF correct"
+        )
 
 
 @dataclass(frozen=True)
@@ -113,12 +122,22 @@ def correct_counts(picks: Sequence[PlayoffPick]) -> Correct:
 
 def hits(correct: Correct, objective: Objective) -> NDArray[np.bool_]:
     """(picks, 256): whether each pick meets the objective in each outcome."""
+    passed = challenges(correct, objective)
     result: NDArray[np.bool_] = (
-        (correct.qf >= objective.min_qf)
-        & (correct.sf >= objective.min_sf)
-        & (correct.gf >= objective.min_gf)
-    )
+        passed[0].astype(np.int64) + passed[1] + passed[2]
+    ) >= objective.min_challenges
     return result
+
+
+def challenges(
+    correct: Correct, objective: Objective
+) -> tuple[NDArray[np.bool_], NDArray[np.bool_], NDArray[np.bool_]]:
+    """(picks, 256) each: whether the QF, SF and GF challenge is passed in each outcome."""
+    return (
+        correct.qf >= objective.min_qf,
+        correct.sf >= objective.min_sf,
+        correct.gf >= objective.min_gf,
+    )
 
 
 @dataclass(frozen=True)
@@ -130,6 +149,8 @@ class PickScore:
     p_gf: float
     se: float = 0.0
     """Monte Carlo error of ``p_objective`` from the strength draws (0 with fixed probabilities)."""
+    p_challenges: tuple[float, float, float] = (0.0, 0.0, 0.0)
+    """P(QF challenge), P(SF challenge), P(GF challenge), each on its own."""
 
     @property
     def expected_total(self) -> float:
@@ -147,6 +168,7 @@ def score_picks(
     correct = correct_counts(picks)
     met = hits(correct, objective).astype(np.float64)
     p_obj = met @ outcome_probs
+    p_ch = [c.astype(np.float64) @ outcome_probs for c in challenges(correct, objective)]
     se = np.zeros(len(picks))
     if per_draw is not None and per_draw.shape[0] > 1:
         values = per_draw @ met.T  # (draws, picks)
@@ -159,6 +181,7 @@ def score_picks(
             float(correct.sf[i] @ outcome_probs),
             float(correct.gf[i] @ outcome_probs),
             float(se[i]),
+            (float(p_ch[0][i]), float(p_ch[1][i]), float(p_ch[2][i])),
         )
         for i, pick in enumerate(picks)
     ]
