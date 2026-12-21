@@ -20,6 +20,7 @@ pickem-next-stage = "pickem.probs.next_stage:main"
 pickem-cards = "pickem.optimizer.leaderboard:main"
 pickem-playoffs = "pickem.playoffs.cli:main"
 pickem-fantasy = "pickem.fantasy.cli:main"
+pickem-playoff-results = "pickem.playoffs.results:main"
 
 [project.optional-dependencies]
 notebooks = [

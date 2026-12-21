@@ -1,0 +1,261 @@
+{
+ "name": "singapore_playoffs",
+ "objective": {
+  "min_qf": 2,
+  "min_sf": 1,
+  "min_gf": 1,
+  "min_challenges": 2
+ },
+ "results": {
+  "source": "https://liquipedia.net/counterstrike/PGL/2026/Singapore/Playoffs",
+  "added_at": "2026-12-21T22:38:26+00:00",
+  "qf_winners": [
+   "FURIA",
+   "1win",
+   "Natus Vincere",
+   "G2"
+  ],
+  "sf_winners": [
+   "FURIA",
+   "Natus Vincere"
+  ],
+  "champion": "FURIA",
+  "third": "G2",
+  "p_outcome": 0.004496962605937071,
+  "p_champion": 0.18528978711098815
+ },
+ "cards": [
+  {
+   "name": "Optimizer #1",
+   "source": "optimizer",
+   "picks": {
+    "QF": [
+     "FURIA",
+     "Vitality",
+     "FUT",
+     "G2"
+    ],
+    "SF": [
+     "Vitality",
+     "FUT"
+    ],
+    "GF": [
+     "Vitality"
+    ]
+   },
+   "p_objective": 0.6244820397423382,
+   "qf_correct": 2,
+   "sf_correct": 0,
+   "gf_correct": false,
+   "challenges": [
+    true,
+    false,
+    false
+   ],
+   "met": false
+  },
+  {
+   "name": "Optimizer #2",
+   "source": "optimizer",
+   "picks": {
+    "QF": [
+     "Spirit",
+     "Vitality",
+     "FUT",
+     "G2"
+    ],
+    "SF": [
+     "Vitality",
+     "FUT"
+    ],
+    "GF": [
+     "Vitality"
+    ]
+   },
+   "p_objective": 0.6216183501723309,
+   "qf_correct": 1,
+   "sf_correct": 0,
+   "gf_correct": false,
+   "challenges": [
+    false,
+    false,
+    false
+   ],
+   "met": false
+  },
+  {
+   "name": "Optimizer #3",
+   "source": "optimizer",
+   "picks": {
+    "QF": [
+     "FURIA",
+     "Vitality",
+     "FUT",
+     "Ninjas in Pyjamas"
+    ],
+    "SF": [
+     "Vitality",
+     "FUT"
+    ],
+    "GF": [
+     "Vitality"
+    ]
+   },
+   "p_objective": 0.6187421332684228,
+   "qf_correct": 1,
+   "sf_correct": 0,
+   "gf_correct": false,
+   "challenges": [
+    false,
+    false,
+    false
+   ],
+   "met": false
+  },
+  {
+   "name": "Optimizer #4",
+   "source": "optimizer",
+   "picks": {
+    "QF": [
+     "Spirit",
+     "Vitality",
+     "FUT",
+     "Ninjas in Pyjamas"
+    ],
+    "SF": [
+     "Vitality",
+     "FUT"
+    ],
+    "GF": [
+     "Vitality"
+    ]
+   },
+   "p_objective": 0.615288406451295,
+   "qf_correct": 0,
+   "sf_correct": 0,
+   "gf_correct": false,
+   "challenges": [
+    false,
+    false,
+    false
+   ],
+   "met": false
+  },
+  {
+   "name": "Optimizer #5",
+   "source": "optimizer",
+   "picks": {
+    "QF": [
+     "FURIA",
+     "Vitality",
+     "FUT",
+     "G2"
+    ],
+    "SF": [
+     "Vitality",
+     "FUT"
+    ],
+    "GF": [
+     "FUT"
+    ]
+   },
+   "p_objective": 0.596823106612465,
+   "qf_correct": 2,
+   "sf_correct": 0,
+   "gf_correct": false,
+   "challenges": [
+    true,
+    false,
+    false
+   ],
+   "met": false
+  },
+  {
+   "name": "A",
+   "source": "me-variant",
+   "picks": {
+    "QF": [
+     "FURIA",
+     "Vitality",
+     "FUT",
+     "G2"
+    ],
+    "SF": [
+     "Vitality",
+     "FUT"
+    ],
+    "GF": [
+     "FUT"
+    ]
+   },
+   "p_objective": 0.596823106612465,
+   "qf_correct": 2,
+   "sf_correct": 0,
+   "gf_correct": false,
+   "challenges": [
+    true,
+    false,
+    false
+   ],
+   "met": false
+  },
+  {
+   "name": "B",
+   "source": "me-variant",
+   "picks": {
+    "QF": [
+     "FURIA",
+     "Vitality",
+     "FUT",
+     "G2"
+    ],
+    "SF": [
+     "Vitality",
+     "FUT"
+    ],
+    "GF": [
+     "Vitality"
+    ]
+   },
+   "p_objective": 0.6244820397423382,
+   "qf_correct": 2,
+   "sf_correct": 0,
+   "gf_correct": false,
+   "challenges": [
+    true,
+    false,
+    false
+   ],
+   "met": false
+  },
+  {
+   "name": "Mine (submitted)",
+   "source": "me",
+   "picks": {
+    "QF": [
+     "FURIA",
+     "Vitality",
+     "FUT",
+     "G2"
+    ],
+    "SF": [
+     "Vitality",
+     "FUT"
+    ],
+    "GF": [
+     "Vitality"
+    ]
+   },
+   "p_objective": 0.6244820397423382,
+   "qf_correct": 2,
+   "sf_correct": 0,
+   "gf_correct": false,
+   "challenges": [
+    true,
+    false,
+    false
+   ],
+   "met": false
+  }
+ ]
+}

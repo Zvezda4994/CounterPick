@@ -42,6 +42,7 @@ Goal: maximize P(>=5 correct picks) per Swiss stage of the PGL Singapore Major 2
   - Fit: logit residuals against the exact bracket probabilities, with the VRS prior and a Laplace covariance, as in the Swiss fit.
 - `--min-challenges k` passes if at least k of the three challenges pass (Singapore 2026: 2).
 - `--freeze NAME` writes snapshots/NAME.json with provenance, plus cards/NAME.csv (columns qf_1-4, sf_1-2, gf). It never replaces an existing snapshot.
+- `pickem-playoff-results --name NAME --liquipedia PAGE` (or `--results` CSV team1,team2,winner) matches the 8 results to the frozen bracket, scores cards/NAME.csv per round and challenge, and writes leaderboards/NAME.json/.md; P(objective) is recomputed from the frozen fit (20k draws, seed 1). Liquipedia's `navi` needs `--alias navi="Natus Vincere"`.
 
 ## HLTV fantasy (src/pickem/fantasy/, pickem-fantasy)
 - Rules are from HLTV's game page (fantasy/676, 2026-11-21). Re-check them before each stage's draft. Each Major stage is its own fantasy game.
