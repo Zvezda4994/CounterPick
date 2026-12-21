@@ -110,10 +110,6 @@ def outcome_table() -> OutcomeTable:
     return OutcomeTable(bits, first, second, winner, loser)
 
 
-def outcome_index(bits: Sequence[bool]) -> int:
-    return sum(int(b) << k for k, b in enumerate(bits))
-
-
 # --- match probabilities ------------------------------------------------------------------
 
 

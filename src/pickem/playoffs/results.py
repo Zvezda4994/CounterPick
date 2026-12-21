@@ -41,7 +41,6 @@ from pickem.playoffs.picks import Objective, PlayoffPick, challenges, correct_co
 from pickem.probs.strength import StrengthModel, bo1_matrix
 
 SCORE_SEED, SCORE_DRAWS = 1, 20_000
-DASH = chr(0x2013)
 
 
 def liquipedia_matches(
