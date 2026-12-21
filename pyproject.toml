@@ -21,6 +21,7 @@ pickem-cards = "pickem.optimizer.leaderboard:main"
 pickem-playoffs = "pickem.playoffs.cli:main"
 pickem-fantasy = "pickem.fantasy.cli:main"
 pickem-playoff-results = "pickem.playoffs.results:main"
+pickem-backtest = "pickem.backtest:main"
 
 [project.optional-dependencies]
 notebooks = [

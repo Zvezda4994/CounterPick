@@ -1,0 +1,150 @@
+{{DISPLAYTITLE:PGL Major Singapore 2026: Playoffs}}
+{{PGL Major 2026 Tabs}}<!--
+|tickername=PGL Major Singapore 2026: Playoffs
+-->{{HiddenDataBox
+|name=PGL Major Singapore 2026
+|liquipediatier=S-Tier
+|sdate=2026-12-10
+|edate=2026-12-13
+}}
+
+==Format==
+* '''Single-Elimination bracket:''' ''December 10<sup>th</sup> - December 13<sup>th</sup>, 2026''
+** Seeded using final [[PGL/2026/Singapore/Stage 3|Stage 3]] standings
+** All matches ''(excl. Grand Final)'' are {{Abbr/Bo3}}
+** The Grand Final is {{Abbr/Bo5}}
+
+==Results==
+{{Bracket|Bracket/8|id=2rF0kBRwaC
+
+<!-- Quarterfinals -->
+|R1M1={{Match
+	|opponent1={{TeamOpponent|furia}}|opponent2={{TeamOpponent|spirit}}
+	|date=December 11, 2026 - 20:40 {{Abbr/SGT}} |finished=true
+	|twitch=PGL |youtube=PGL |kick=PGL
+	|map1={{Map|map=Ancient|finished=true
+		|t1firstside=ct|t1t=3|t1ct=7|t2t=5|t2ct=8
+		|stats=246278|vod=https://youtu.be/7RFpnuMPdGc?t=32}}
+	|map2={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=9|t1ct=3|t2t=9|t2ct=3
+		|o1t1firstside=ct|o1t1t=2|o1t1ct=2|o1t2t=1|o1t2ct=1
+		|stats=246283|vod=https://youtu.be/7RFpnuMPdGc?t=3182}}
+	|map3={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=7|t1ct=6|t2t=6|t2ct=2
+		|stats=246286|vod=https://youtu.be/7RFpnuMPdGc?t=7505}}
+	|hltv=2400792
+	}}
+|R1M2={{Match
+	|opponent1={{TeamOpponent|1w}}|opponent2={{TeamOpponent|vit}}
+	|date=December 11, 2026 - 17:00 {{Abbr/SGT}} |finished=true
+	|twitch=PGL |youtube=PGL |kick=PGL
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=t|t1t=5|t1ct=8|t2t=4|t2ct=7
+		|stats=246272|vod=https://youtu.be/ay_V0gLn4PM?t=30}}
+	|map2={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=5|t1ct=8|t2t=0|t2ct=7
+		|stats=246275|vod=https://youtu.be/ay_V0gLn4PM?t=4127}}
+	|map3={{Map|map=Mirage|finished=skip}}
+	|hltv=2400791
+	}}
+|R1M3={{Match
+	|opponent1={{TeamOpponent|g2}}|opponent2={{TeamOpponent|nip}}
+	|date=December 10, 2026 - 17:00 {{Abbr/SGT}} |finished=true
+	|twitch=PGL |youtube=PGL |kick=PGL
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=6|t1ct=7|t2t=5|t2ct=5
+		|stats=246234|vod=https://youtu.be/SsUUc7P7rjg?t=34}}
+	|map2={{Map|map=Anubis|finished=true
+		|t1firstside=t|t1t=8|t1ct=5|t2t=5|t2ct=4
+		|stats=246239|vod=https://youtu.be/SsUUc7P7rjg?t=2868}}
+	|map3={{Map|map=Ancient|finished=skip}}
+	|hltv=2400789
+	}}
+|R1M4={{Match
+	|opponent1={{TeamOpponent|navi}}|opponent2={{TeamOpponent|fut}}
+	|date=December 10, 2026 - 20:25 {{Abbr/SGT}} |finished=true
+	|twitch=PGL |youtube=PGL |kick=PGL
+	|map1={{Map|map=Ancient|finished=true
+		|t1firstside=t|t1t=8|t1ct=5|t2t=6|t2ct=4
+		|stats=246246|vod=https://youtu.be/adYKmxcvPh8?t=44}}
+	|map2={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=5|t1ct=8|t2t=4|t2ct=7
+		|stats=246248|vod=https://youtu.be/adYKmxcvPh8?t=3025}}
+	|map3={{Map|map=Nuke|finished=skip}}
+	|hltv=2400790
+	}}
+
+<!-- Semifinals -->
+|R2M1={{Match
+	|opponent1={{TeamOpponent|furia}}|opponent2={{TeamOpponent|1w}}
+	|date=December 12, 2026 - 20:00 {{Abbr/SGT}} |finished=true
+	|twitch=PGL |youtube=PGL |kick=PGL
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=3|t1ct=10|t2t=2|t2ct=0
+		|stats=246315|vod=https://youtu.be/MTIw5P5Wsvc?t=33}}
+	|map2={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=7|t1ct=6|t2t=4|t2ct=5
+		|stats=246318|vod=https://youtu.be/MTIw5P5Wsvc?t=2741}}
+	|map3={{Map|map=Mirage|finished=skip}}
+	|hltv=2400794
+	}}
+|R2M2={{Match
+	|opponent1={{TeamOpponent|g2}}|opponent2={{TeamOpponent|navi}}
+	|date=December 12, 2026 - 17:00 {{Abbr/SGT}} |finished=true
+	|twitch=PGL |youtube=PGL |kick=PGL
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=3|t1ct=6|t2t=6|t2ct=7
+		|stats=246307|vod=https://youtu.be/Z4Y1bXQ6wNo?t=30}}
+	|map2={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=3|t1ct=1|t2t=4|t2ct=9
+		|stats=246309|vod=https://youtu.be/Z4Y1bXQ6wNo?t=3180}}
+	|map3={{Map|map=Ancient|finished=skip}}
+	|hltv=2400793
+	}}
+
+<!-- Grand Final -->
+|R3M1={{Match
+	|opponent1={{TeamOpponent|furia}}|opponent2={{TeamOpponent|navi}}
+    |date=December 13, 2026 - 18:45 {{Abbr/SGT}} |finished=true
+	|twitch=PGL |youtube=PGL |kick=PGL
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=10|t1ct=3|t2t=3|t2ct=2
+		|stats=246340|vod=https://youtu.be/nCwAvbZ2gYE?t=28}}
+	|map2={{Map|map=Ancient|finished=true
+		|t1firstside=ct|t1t=4|t1ct=9|t2t=3|t2ct=4
+		|stats=246342|vod=https://youtu.be/nCwAvbZ2gYE?t=2456}}
+	|map3={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=4|t1ct=4|t2t=5|t2ct=8
+		|stats=246344|vod=https://youtu.be/nCwAvbZ2gYE?t=4744}}
+	|map4={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=4|t1ct=9|t2t=3|t2ct=1
+		|stats=246346|vod=https://youtu.be/nCwAvbZ2gYE?t=7594}}
+	|map5={{Map|map=Mirage|finished=skip}}
+	|hltv=2400796
+	}}
+
+<!-- Third Place Match -->
+|RxMTP={{Match
+    |opponent1={{TeamOpponent|1w}}|opponent2={{TeamOpponent|g2}}
+    |date=December 13, 2026 - 14:30 {{Abbr/SGT}} |finished=true
+	|twitch=PGL |youtube=PGL |kick=PGL
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=6|t1ct=7|t2t=3|t2ct=6
+		|stats=246337|vod=https://youtu.be/2vZHyDh5nH4?t=34}}
+	|map2={{Map|map=Ancient|finished=true
+		|t1firstside=ct|t1t=1|t1ct=5|t2t=7|t2ct=6
+		|stats=246338|vod=https://youtu.be/2vZHyDh5nH4?t=2855}}
+	|map3={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=5|t1ct=6|t2t=6|t2ct=7
+		|stats=246339|vod=https://youtu.be/2vZHyDh5nH4?t=5333}}
+	|hltv=2400795
+    }}
+}}
+
+==Streams==
+{{#section:PGL/2026/Singapore|streams-primary}}
+
+==References==
+{{Reflist}}
+<br/>
+{{Majors Navbox}}
