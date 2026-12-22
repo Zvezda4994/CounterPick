@@ -297,7 +297,8 @@ def run(root: Path, n_sims: int = 20_000) -> list[str]:
         "",
         *gain_lines(matches, slope),
         "",
-        f"Team outcomes per Swiss stage (16 teams x 3 stages), from {n_sims:,} simulated stages each:",
+        "Team outcomes per Swiss stage (16 teams x 3 stages), "
+        f"from {n_sims:,} simulated stages each:",
         "",
         *team_table(stages, PRIOR_SLOPE, n_sims),
     ]
